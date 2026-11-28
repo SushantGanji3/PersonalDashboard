@@ -1,10 +1,21 @@
 {
-  "generatedAt": "2026-11-28T18:10:17Z",
-  "totalOpen": 1496,
-  "totalNewgrad": 229,
+  "generatedAt": "2026-11-28T18:20:16Z",
+  "totalOpen": 1498,
+  "totalNewgrad": 231,
   "totalOther": 1267,
   "source": "job-alerts (SimplifyJobs / vanshb03) + newgrad-jobs.com",
   "items": [
+    {
+      "id": "newgrad-jobs:6a760ceda26ccc369f8336e0",
+      "company": "Varda Space",
+      "title": "Site Reliability Internship - Spring 2027",
+      "url": "https://jobright.ai/jobs/info/6a760ceda26ccc369f8336e0",
+      "location": "El Segundo, CA",
+      "datePosted": 1795856313,
+      "source": "newgrad-jobs",
+      "season": "Spring 2027",
+      "isNew": true
+    },
     {
       "id": "newgrad-jobs:6b0b043d2baa9fb07ea4ab23",
       "company": "TikTok",
@@ -14,6 +25,17 @@
       "datePosted": 1795855293,
       "source": "newgrad-jobs",
       "season": "Summer 2027",
+      "isNew": false
+    },
+    {
+      "id": "newgrad-jobs:6aeec0ba40b5de2d2b30e5e4",
+      "company": "Amazon",
+      "title": "Software Development Engineer, Platform Engineering & Emerging Technology",
+      "url": "https://jobright.ai/jobs/info/6aeec0ba40b5de2d2b30e5e4",
+      "location": "Seattle, WA",
+      "datePosted": 1795854814,
+      "source": "newgrad-jobs",
+      "season": null,
       "isNew": false
     },
     {
@@ -34,17 +56,6 @@
       "url": "https://jobright.ai/jobs/info/6a72950702d93145bf895467",
       "location": "Hawthorne, CA",
       "datePosted": 1795854094,
-      "source": "newgrad-jobs",
-      "season": null,
-      "isNew": false
-    },
-    {
-      "id": "newgrad-jobs:6aeec0ba40b5de2d2b30e5e4",
-      "company": "Amazon",
-      "title": "Software Development Engineer, Platform Engineering & Emerging Technology",
-      "url": "https://jobright.ai/jobs/info/6aeec0ba40b5de2d2b30e5e4",
-      "location": "Seattle, WA",
-      "datePosted": 1795853742,
       "source": "newgrad-jobs",
       "season": null,
       "isNew": false
@@ -105,10 +116,10 @@
       "isNew": false
     },
     {
-      "id": "newgrad-jobs:6adb0891cb58d64fcd372722",
+      "id": "newgrad-jobs:6adb0892c5c64fa3d9cad4fe",
       "company": "Amalgamated Bank",
       "title": "AI Engineer",
-      "url": "https://jobright.ai/jobs/info/6adb0891cb58d64fcd372722",
+      "url": "https://jobright.ai/jobs/info/6adb0892c5c64fa3d9cad4fe",
       "location": "New York, NY",
       "datePosted": 1795849391,
       "source": "newgrad-jobs",
@@ -600,6 +611,17 @@
       "isNew": false
     },
     {
+      "id": "newgrad-jobs:6b0b1361dd884ad2cc5910a4",
+      "company": "Intezra, Inc.",
+      "title": "Infrastructure Engineer",
+      "url": "https://jobright.ai/jobs/info/6b0b1361dd884ad2cc5910a4",
+      "location": "Columbia, MD",
+      "datePosted": 1795791656,
+      "source": "newgrad-jobs",
+      "season": null,
+      "isNew": true
+    },
+    {
       "id": "newgrad-jobs:6ad261cb5290d4375c452b14",
       "company": "Booz Allen Hamilton",
       "title": "Software Engineer",
@@ -639,28 +661,6 @@
       "url": "https://jobright.ai/jobs/info/6ad26d645290d4375c452f86",
       "location": "Des Moines, IA",
       "datePosted": 1795787390,
-      "source": "newgrad-jobs",
-      "season": null,
-      "isNew": false
-    },
-    {
-      "id": "newgrad-jobs:6ad167383d3a5aa909b3a4cd",
-      "company": "Inversion",
-      "title": "Avionics Embedded Software Engineer - Summer Internship 2027",
-      "url": "https://jobright.ai/jobs/info/6ad167383d3a5aa909b3a4cd",
-      "location": "Los Angeles, CA",
-      "datePosted": 1795778981,
-      "source": "newgrad-jobs",
-      "season": "Summer",
-      "isNew": false
-    },
-    {
-      "id": "newgrad-jobs:6b075cea08b131a5c6579d63",
-      "company": "Faropoint",
-      "title": "Software Engineer",
-      "url": "https://jobright.ai/jobs/info/6b075cea08b131a5c6579d63",
-      "location": "Hoboken, NJ",
-      "datePosted": 1795778467,
       "source": "newgrad-jobs",
       "season": null,
       "isNew": false
