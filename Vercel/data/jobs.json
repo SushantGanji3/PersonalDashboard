@@ -1,20 +1,20 @@
 {
-  "generatedAt": "2026-11-28T16:10:20Z",
+  "generatedAt": "2026-11-28T16:20:16Z",
   "totalOpen": 1491,
   "totalNewgrad": 224,
   "totalOther": 1267,
   "source": "job-alerts (SimplifyJobs / vanshb03) + newgrad-jobs.com",
   "items": [
     {
-      "id": "newgrad-jobs:6adb0892c5c64fa3d9cad4fe",
+      "id": "newgrad-jobs:6adb0891cb58d64fcd372722",
       "company": "Amalgamated Bank",
       "title": "AI Engineer",
-      "url": "https://jobright.ai/jobs/info/6adb0892c5c64fa3d9cad4fe",
+      "url": "https://jobright.ai/jobs/info/6adb0891cb58d64fcd372722",
       "location": "New York, NY",
       "datePosted": 1795849391,
       "source": "newgrad-jobs",
       "season": null,
-      "isNew": false
+      "isNew": true
     },
     {
       "id": "newgrad-jobs:6aee20c4d20350c7a5078e44",
@@ -34,6 +34,17 @@
       "url": "https://jobright.ai/jobs/info/6a989dfb83fc633357632942",
       "location": "Niles, IL",
       "datePosted": 1795848554,
+      "source": "newgrad-jobs",
+      "season": null,
+      "isNew": false
+    },
+    {
+      "id": "newgrad-jobs:6aee588ccaf8e660b87dec46",
+      "company": "Cisco",
+      "title": "Software Engineer Data & AI II (Full Time) \u2013 United States",
+      "url": "https://jobright.ai/jobs/info/6aee588ccaf8e660b87dec46",
+      "location": "San Jose, CA; Carlsbad, CA; Durham, NC; San Francisco, CA; Seattle, WA",
+      "datePosted": 1795848363,
       "source": "newgrad-jobs",
       "season": null,
       "isNew": false
@@ -78,17 +89,6 @@
       "url": "https://jobright.ai/jobs/info/6ac09c70372c01f6cd72c5af",
       "location": "Sterling, VA",
       "datePosted": 1795847442,
-      "source": "newgrad-jobs",
-      "season": null,
-      "isNew": false
-    },
-    {
-      "id": "newgrad-jobs:6aee588ccaf8e660b87dec46",
-      "company": "Cisco",
-      "title": "Software Engineer Data & AI II (Full Time) \u2013 United States",
-      "url": "https://jobright.ai/jobs/info/6aee588ccaf8e660b87dec46",
-      "location": "San Jose, CA; Carlsbad, CA; Durham, NC; San Francisco, CA; Seattle, WA",
-      "datePosted": 1795846806,
       "source": "newgrad-jobs",
       "season": null,
       "isNew": false
@@ -600,10 +600,10 @@
       "isNew": false
     },
     {
-      "id": "newgrad-jobs:6a989dff83fc633357632945",
+      "id": "newgrad-jobs:6a9a5221fe45b8490f603859",
       "company": "Shure",
       "title": "Cloud Software Engineering Intern",
-      "url": "https://jobright.ai/jobs/info/6a989dff83fc633357632945",
+      "url": "https://jobright.ai/jobs/info/6a9a5221fe45b8490f603859",
       "location": "Niles, IL",
       "datePosted": 1795774981,
       "source": "newgrad-jobs",
