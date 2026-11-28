@@ -1,10 +1,21 @@
 {
-  "generatedAt": "2026-11-28T15:20:17Z",
-  "totalOpen": 1486,
-  "totalNewgrad": 219,
+  "generatedAt": "2026-11-28T15:30:21Z",
+  "totalOpen": 1488,
+  "totalNewgrad": 221,
   "totalOther": 1267,
   "source": "job-alerts (SimplifyJobs / vanshb03) + newgrad-jobs.com",
   "items": [
+    {
+      "id": "newgrad-jobs:6b0ae5df5f0c27a3a3cef3c1",
+      "company": "MANTECH",
+      "title": "C++ Developer Intern",
+      "url": "https://jobright.ai/jobs/info/6b0ae5df5f0c27a3a3cef3c1",
+      "location": "Lexington Park, MD",
+      "datePosted": 1795847519,
+      "source": "newgrad-jobs",
+      "season": null,
+      "isNew": true
+    },
     {
       "id": "newgrad-jobs:6ac09c70372c01f6cd72c5af",
       "company": "REI Systems",
@@ -14,7 +25,7 @@
       "datePosted": 1795847442,
       "source": "newgrad-jobs",
       "season": null,
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "newgrad-jobs:6aea0f00913589212b1f2c67",
@@ -224,6 +235,17 @@
       "source": "newgrad-jobs",
       "season": null,
       "isNew": false
+    },
+    {
+      "id": "newgrad-jobs:6adb10cfcb58d64fcd372ba9",
+      "company": "Hidden Level",
+      "title": "Full Stack Software Engineering Intern \u2013 Summer 2027",
+      "url": "https://jobright.ai/jobs/info/6adb10cfcb58d64fcd372ba9",
+      "location": "Syracuse, NY",
+      "datePosted": 1795834359,
+      "source": "newgrad-jobs",
+      "season": "Summer 2027",
+      "isNew": true
     },
     {
       "id": "newgrad-jobs:6aecee313a3fa7f03ea8a8e7",
@@ -639,28 +661,6 @@
       "url": "https://jobright.ai/jobs/info/6a7a4a43a26ccc369f83dad3",
       "location": "Dallas, TX",
       "datePosted": 1795767301,
-      "source": "newgrad-jobs",
-      "season": null,
-      "isNew": false
-    },
-    {
-      "id": "newgrad-jobs:6ae83e85bad9293a40a44c07",
-      "company": "Snap Inc.",
-      "title": "2027 Generative Media Research Intern",
-      "url": "https://jobright.ai/jobs/info/6ae83e85bad9293a40a44c07",
-      "location": "Los Angeles, CA",
-      "datePosted": 1795767053,
-      "source": "newgrad-jobs",
-      "season": null,
-      "isNew": false
-    },
-    {
-      "id": "newgrad-jobs:6a989a3e83fc633357632819",
-      "company": "Hadrian",
-      "title": "Data Science/ Data Engineer Intern",
-      "url": "https://jobright.ai/jobs/info/6a989a3e83fc633357632819",
-      "location": "Torrance, CA; Los Angeles, CA",
-      "datePosted": 1795765374,
       "source": "newgrad-jobs",
       "season": null,
       "isNew": false
