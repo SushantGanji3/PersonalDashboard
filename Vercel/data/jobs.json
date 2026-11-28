@@ -1,15 +1,48 @@
 {
-  "generatedAt": "2026-11-28T16:40:18Z",
-  "totalOpen": 1491,
-  "totalNewgrad": 224,
+  "generatedAt": "2026-11-28T16:50:17Z",
+  "totalOpen": 1494,
+  "totalNewgrad": 227,
   "totalOther": 1267,
   "source": "job-alerts (SimplifyJobs / vanshb03) + newgrad-jobs.com",
   "items": [
     {
-      "id": "newgrad-jobs:6adb0891cb58d64fcd372722",
+      "id": "newgrad-jobs:6ae8bb90fb2cd420ace680bd",
+      "company": "IBM",
+      "title": "AI Software Engineer Spring Co-op 2027",
+      "url": "https://jobright.ai/jobs/info/6ae8bb90fb2cd420ace680bd",
+      "location": "Poughkeepsie, NY; Durham, NC; San Jose, CA",
+      "datePosted": 1795850866,
+      "source": "newgrad-jobs",
+      "season": "Spring",
+      "isNew": false
+    },
+    {
+      "id": "newgrad-jobs:6adbaa4a46a8cabdc1ff41e3",
+      "company": "IBM",
+      "title": "AI Foundations - Research Scientist - Research Internship - 2027",
+      "url": "https://jobright.ai/jobs/info/6adbaa4a46a8cabdc1ff41e3",
+      "location": "Yorktown Heights, NY; San Jose, CA; Cambridge, MA",
+      "datePosted": 1795850804,
+      "source": "newgrad-jobs",
+      "season": null,
+      "isNew": true
+    },
+    {
+      "id": "newgrad-jobs:6aee1fb0bd2f33eea72d7b52",
+      "company": "Salk Institute for Biological Studies",
+      "title": "Core Research Software Engineer I - Integrated Genomics Core",
+      "url": "https://jobright.ai/jobs/info/6aee1fb0bd2f33eea72d7b52",
+      "location": "San Diego, CA",
+      "datePosted": 1795850322,
+      "source": "newgrad-jobs",
+      "season": null,
+      "isNew": false
+    },
+    {
+      "id": "newgrad-jobs:6adb0892c5c64fa3d9cad4fe",
       "company": "Amalgamated Bank",
       "title": "AI Engineer",
-      "url": "https://jobright.ai/jobs/info/6adb0891cb58d64fcd372722",
+      "url": "https://jobright.ai/jobs/info/6adb0892c5c64fa3d9cad4fe",
       "location": "New York, NY",
       "datePosted": 1795849391,
       "source": "newgrad-jobs",
@@ -28,15 +61,15 @@
       "isNew": false
     },
     {
-      "id": "newgrad-jobs:6a989dfb83fc633357632942",
+      "id": "newgrad-jobs:6a9960b3040e5c3d07595dba",
       "company": "Shure",
       "title": "Automated Test Software Engineering Intern",
-      "url": "https://jobright.ai/jobs/info/6a989dfb83fc633357632942",
+      "url": "https://jobright.ai/jobs/info/6a9960b3040e5c3d07595dba",
       "location": "Niles, IL",
       "datePosted": 1795848554,
       "source": "newgrad-jobs",
       "season": null,
-      "isNew": false
+      "isNew": true
     },
     {
       "id": "newgrad-jobs:6aee588ccaf8e660b87dec46",
@@ -105,6 +138,17 @@
       "isNew": false
     },
     {
+      "id": "newgrad-jobs:6a982fd511f73b6462c8d0de",
+      "company": "Genuine Parts Company",
+      "title": "Software Engineer - QA Analyst Intern",
+      "url": "https://jobright.ai/jobs/info/6a982fd511f73b6462c8d0de",
+      "location": "Birmingham, AL",
+      "datePosted": 1795845019,
+      "source": "newgrad-jobs",
+      "season": null,
+      "isNew": false
+    },
+    {
       "id": "newgrad-jobs:6ab17988f9692ca98b049dc5",
       "company": "IBM",
       "title": "AI Foundations - Software Engineer - Research Internship 2027",
@@ -155,17 +199,6 @@
       "url": "https://jobright.ai/jobs/info/6b0a54290dcf7f64923b6c61",
       "location": "Seattle, WA",
       "datePosted": 1795843525,
-      "source": "newgrad-jobs",
-      "season": null,
-      "isNew": false
-    },
-    {
-      "id": "newgrad-jobs:6a982fd511f73b6462c8d0de",
-      "company": "Genuine Parts Company",
-      "title": "Software Engineer - QA Analyst Intern",
-      "url": "https://jobright.ai/jobs/info/6a982fd511f73b6462c8d0de",
-      "location": "Birmingham, AL",
-      "datePosted": 1795843472,
       "source": "newgrad-jobs",
       "season": null,
       "isNew": false
@@ -628,39 +661,6 @@
       "url": "https://jobright.ai/jobs/info/6aed1432a9ea762a04094bbc",
       "location": "Palo Alto, CA",
       "datePosted": 1795770160,
-      "source": "newgrad-jobs",
-      "season": null,
-      "isNew": false
-    },
-    {
-      "id": "newgrad-jobs:6af73a058242286400642e24",
-      "company": "Wyetech, LLC",
-      "title": "Software Engineer, Skill Level 0 or 1",
-      "url": "https://jobright.ai/jobs/info/6af73a058242286400642e24",
-      "location": "Annapolis Junction, MD",
-      "datePosted": 1795770074,
-      "source": "newgrad-jobs",
-      "season": null,
-      "isNew": false
-    },
-    {
-      "id": "newgrad-jobs:6af7dd6f35427cce9bb2a51e",
-      "company": "EY",
-      "title": "Government and Infrastructure - AI & Data - GenAI Developer",
-      "url": "https://jobright.ai/jobs/info/6af7dd6f35427cce9bb2a51e",
-      "location": "McLean, VA",
-      "datePosted": 1795769880,
-      "source": "newgrad-jobs",
-      "season": null,
-      "isNew": false
-    },
-    {
-      "id": "newgrad-jobs:6aea3576913589212b1f491d",
-      "company": "SpaceX",
-      "title": "Propulsion Software Engineer (Falcon Engineering)",
-      "url": "https://jobright.ai/jobs/info/6aea3576913589212b1f491d",
-      "location": "Hawthorne, CA",
-      "datePosted": 1795769584,
       "source": "newgrad-jobs",
       "season": null,
       "isNew": false
