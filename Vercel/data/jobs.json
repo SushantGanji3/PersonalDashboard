@@ -1,10 +1,21 @@
 {
-  "generatedAt": "2026-11-29T16:10:16Z",
-  "totalOpen": 1495,
-  "totalNewgrad": 231,
+  "generatedAt": "2026-11-29T16:20:16Z",
+  "totalOpen": 1497,
+  "totalNewgrad": 233,
   "totalOther": 1264,
   "source": "job-alerts (SimplifyJobs / vanshb03) + newgrad-jobs.com",
   "items": [
+    {
+      "id": "newgrad-jobs:6b0c48a9de8d0a95e27da56e",
+      "company": "Microsoft",
+      "title": "Software Engineer - CTJ - Top Secret",
+      "url": "https://jobright.ai/jobs/info/6b0c48a9de8d0a95e27da56e",
+      "location": "Reston, VA",
+      "datePosted": 1795938345,
+      "source": "newgrad-jobs",
+      "season": null,
+      "isNew": true
+    },
     {
       "id": "newgrad-jobs:6ab5bc02b3db59402d0fecc2",
       "company": "Amazon",
@@ -15,6 +26,17 @@
       "source": "newgrad-jobs",
       "season": "Summer 2027",
       "isNew": false
+    },
+    {
+      "id": "newgrad-jobs:6ab6cb6a39fd8792cb73c19e",
+      "company": "Roblox",
+      "title": "Software Engineer, GenAI Platform",
+      "url": "https://jobright.ai/jobs/info/6ab6cb6a39fd8792cb73c19e",
+      "location": "San Mateo, CA",
+      "datePosted": 1795935706,
+      "source": "newgrad-jobs",
+      "season": null,
+      "isNew": true
     },
     {
       "id": "newgrad-jobs:6a7f67b119ce4e6e9d9379a1",
@@ -48,6 +70,17 @@
       "source": "newgrad-jobs",
       "season": "Summer 2027",
       "isNew": false
+    },
+    {
+      "id": "newgrad-jobs:6a970608d13b4819f39de986",
+      "company": "SpaceX",
+      "title": "Full Stack Engineer, Flight Software",
+      "url": "https://jobright.ai/jobs/info/6a970608d13b4819f39de986",
+      "location": "Hawthorne, CA",
+      "datePosted": 1795933858,
+      "source": "newgrad-jobs",
+      "season": null,
+      "isNew": true
     },
     {
       "id": "newgrad-jobs:6b0c340a2baa9fb07ea4c31d",
@@ -630,39 +663,6 @@
       "datePosted": 1795844137,
       "source": "newgrad-jobs",
       "season": null,
-      "isNew": false
-    },
-    {
-      "id": "newgrad-jobs:6b0a54290dcf7f64923b6c61",
-      "company": "Amazon",
-      "title": "Data Engineer I, SPIV Data Engineering",
-      "url": "https://jobright.ai/jobs/info/6b0a54290dcf7f64923b6c61",
-      "location": "Seattle, WA",
-      "datePosted": 1795843525,
-      "source": "newgrad-jobs",
-      "season": null,
-      "isNew": false
-    },
-    {
-      "id": "newgrad-jobs:6ad1451ae2d41540d4a6f943",
-      "company": "Kensho Technologies",
-      "title": "Machine Learning Operations Engineer I",
-      "url": "https://jobright.ai/jobs/info/6ad1451ae2d41540d4a6f943",
-      "location": "United States",
-      "datePosted": 1795842710,
-      "source": "newgrad-jobs",
-      "season": null,
-      "isNew": false
-    },
-    {
-      "id": "newgrad-jobs:6b0acc11dd884ad2cc5908d4",
-      "company": "TikTok",
-      "title": "Network Security Software Engineer Intern (Security Engineering) - 2027 Fall",
-      "url": "https://jobright.ai/jobs/info/6b0acc11dd884ad2cc5908d4",
-      "location": "San Jose, CA",
-      "datePosted": 1795840913,
-      "source": "newgrad-jobs",
-      "season": "Fall 2027",
       "isNew": false
     },
     {
