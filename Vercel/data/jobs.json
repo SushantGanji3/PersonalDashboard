@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-11-29T17:40:17Z",
-  "totalOpen": 1495,
-  "totalNewgrad": 231,
+  "generatedAt": "2026-11-29T17:50:18Z",
+  "totalOpen": 1494,
+  "totalNewgrad": 230,
   "totalOther": 1264,
   "source": "job-alerts (SimplifyJobs / vanshb03) + newgrad-jobs.com",
   "items": [
@@ -14,7 +14,7 @@
       "datePosted": 1795942081,
       "source": "newgrad-jobs",
       "season": null,
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "newgrad-jobs:6b0c55cbab74e9fc7aef1325",
@@ -25,7 +25,7 @@
       "datePosted": 1795941707,
       "source": "newgrad-jobs",
       "season": "Summer 2027",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "newgrad-jobs:6a9e2d6775edfa11b471070d",
@@ -243,17 +243,6 @@
       "url": "https://jobright.ai/jobs/info/6ac7f02bfe8f33a85d4fe20d",
       "location": "Cambridge, MA; Concord, MA",
       "datePosted": 1795919753,
-      "source": "newgrad-jobs",
-      "season": null,
-      "isNew": false
-    },
-    {
-      "id": "newgrad-jobs:6a987e47af954907d6573a56",
-      "company": "Tensor Auto",
-      "title": "Software Engineer: Sensor Calibration",
-      "url": "https://jobright.ai/jobs/info/6a987e47af954907d6573a56",
-      "location": "San Jose, CA; Singapore; Dubai, Dubai",
-      "datePosted": 1795917630,
       "source": "newgrad-jobs",
       "season": null,
       "isNew": false
@@ -556,10 +545,10 @@
       "isNew": false
     },
     {
-      "id": "newgrad-jobs:6adb0891cb58d64fcd372722",
+      "id": "newgrad-jobs:6adb0892c5c64fa3d9cad4fe",
       "company": "Amalgamated Bank",
       "title": "AI Engineer",
-      "url": "https://jobright.ai/jobs/info/6adb0891cb58d64fcd372722",
+      "url": "https://jobright.ai/jobs/info/6adb0892c5c64fa3d9cad4fe",
       "location": "New York, NY",
       "datePosted": 1795849391,
       "source": "newgrad-jobs",
@@ -661,6 +650,17 @@
       "url": "https://jobright.ai/jobs/info/6b0a54290dcf7f64923b6c61",
       "location": "Seattle, WA",
       "datePosted": 1795843525,
+      "source": "newgrad-jobs",
+      "season": null,
+      "isNew": false
+    },
+    {
+      "id": "newgrad-jobs:6ad1451ae2d41540d4a6f943",
+      "company": "Kensho Technologies",
+      "title": "Machine Learning Operations Engineer I",
+      "url": "https://jobright.ai/jobs/info/6ad1451ae2d41540d4a6f943",
+      "location": "United States",
+      "datePosted": 1795842710,
       "source": "newgrad-jobs",
       "season": null,
       "isNew": false
