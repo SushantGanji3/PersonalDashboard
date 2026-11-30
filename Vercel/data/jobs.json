@@ -1,10 +1,21 @@
 {
-  "generatedAt": "2026-11-30T23:30:19Z",
-  "totalOpen": 1496,
+  "generatedAt": "2026-11-30T23:33:09Z",
+  "totalOpen": 1499,
   "totalNewgrad": 251,
-  "totalOther": 1245,
+  "totalOther": 1248,
   "source": "job-alerts (SimplifyJobs / vanshb03) + newgrad-jobs.com",
   "items": [
+    {
+      "id": "simplify:13c18aad-cb5f-4813-afbc-9c31ac3ab811",
+      "company": "Amazon",
+      "title": "Software Developer Engineer",
+      "url": "https://amazon.jobs/en/jobs/10616800/software-dev-engineer",
+      "location": "San Jose, CA, San Jos\u00e9 Province, San Jos\u00e9, Costa Rica",
+      "datePosted": 1796079897,
+      "source": "aggregator",
+      "season": null,
+      "isNew": true
+    },
     {
       "id": "simplify:fad42810-a923-4aaa-8d2b-24a69ca14bba",
       "company": "Gusto",
@@ -710,6 +721,17 @@
       "isNew": false
     },
     {
+      "id": "simplify:fac17344-892e-416b-9858-51667e4d1936",
+      "company": "Northrop Grumman",
+      "title": "Associate Embedded Software Engineer",
+      "url": "https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-Utah-Roy/XMLNAME-2027-Associate-Embedded-Software-Engineer---Roy-UT_R10262293-1",
+      "location": "Roy, UT",
+      "datePosted": 1795996800,
+      "source": "aggregator",
+      "season": null,
+      "isNew": true
+    },
+    {
       "id": "simplify:f11a83b2-59da-43ef-9f7c-3b67a7e3411c",
       "company": "Cisco",
       "title": "Software Engineer",
@@ -1139,6 +1161,17 @@
       "isNew": false
     },
     {
+      "id": "simplify:bb4df03f-cdf9-493c-8743-3f139dc83df3",
+      "company": "Zscaler",
+      "title": "Software Development Engineer",
+      "url": "https://job-boards.greenhouse.io/zscaler/jobs/5283494007",
+      "location": "Santa Clara, CA",
+      "datePosted": 1795196320,
+      "source": "aggregator",
+      "season": null,
+      "isNew": false
+    },
+    {
       "id": "simplify:0e961056-83ab-48ac-b418-5d457f9c4031",
       "company": "L3Harris",
       "title": "Associate Embedded Software Engineer",
@@ -1288,39 +1321,6 @@
       "url": "https://go.vansh.nyc/1Dw",
       "location": "Newark, CA",
       "datePosted": 1795046400,
-      "source": "aggregator",
-      "season": "Summer",
-      "isNew": false
-    },
-    {
-      "id": "simplify:88d084be-2fbe-4e84-bc8e-0cac901f9f1d",
-      "company": "Zoox",
-      "title": "Contract Student Worker - Software Engineer - 40hrs/wk",
-      "url": "https://jobs.lever.co/zoox/839d987e-2236-4efe-8753-ee208b8d4e29/apply",
-      "location": "Foster City, CA",
-      "datePosted": 1795045791,
-      "source": "aggregator",
-      "season": null,
-      "isNew": false
-    },
-    {
-      "id": "simplify:26fa4e32-b501-44ab-87b3-253fe6adc3a1",
-      "company": "Zoox",
-      "title": "Data Scientist",
-      "url": "https://jobs.lever.co/zoox/c6d372ce-1203-4d34-bd3e-f637e7d23483/apply",
-      "location": "Foster City, CA",
-      "datePosted": 1795045790,
-      "source": "aggregator",
-      "season": null,
-      "isNew": false
-    },
-    {
-      "id": "simplify:e529c65c-8dcb-4357-b569-f601c04b1677",
-      "company": "Microsoft",
-      "title": "Research Intern, Computer Vision and Deep Learning",
-      "url": "https://go.vansh.nyc/1Cv",
-      "location": "Redmond, WA",
-      "datePosted": 1795040940,
       "source": "aggregator",
       "season": "Summer",
       "isNew": false
