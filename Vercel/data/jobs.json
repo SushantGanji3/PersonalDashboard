@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-11-30T16:00:23Z",
-  "totalOpen": 1483,
+  "generatedAt": "2026-11-30T16:10:16Z",
+  "totalOpen": 1485,
   "totalNewgrad": 236,
-  "totalOther": 1247,
+  "totalOther": 1249,
   "source": "job-alerts (SimplifyJobs / vanshb03) + newgrad-jobs.com",
   "items": [
     {
@@ -213,6 +213,17 @@
       "source": "newgrad-jobs",
       "season": null,
       "isNew": false
+    },
+    {
+      "id": "simplify:df49dd9f-acb2-4bb4-9e85-d547b3605d9e",
+      "company": "RTX",
+      "title": "Software Developer Intern",
+      "url": "https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-MA-TEWKSBURY-TB3--50-Apple-Hill-Dr--CONCORD-BLDG-Tewksbury-Tb3-300-Concord/Software-Development-Intern--Summer-2027-_01890492",
+      "location": "Tewksbury, MA",
+      "datePosted": 1795996800,
+      "source": "aggregator",
+      "season": null,
+      "isNew": true
     },
     {
       "id": "newgrad-jobs:6b0d467fc9045bd0de8bb89f",
@@ -1312,17 +1323,6 @@
       "datePosted": 1795020329,
       "source": "aggregator",
       "season": null,
-      "isNew": false
-    },
-    {
-      "id": "simplify:73863aac-542c-4b1b-a529-014e8b839a56",
-      "company": "Airbnb",
-      "title": "Software Engineering Intern",
-      "url": "https://go.vansh.nyc/1C6",
-      "location": "San Francisco, CA",
-      "datePosted": 1794978623,
-      "source": "aggregator",
-      "season": "Summer",
       "isNew": false
     }
   ]
