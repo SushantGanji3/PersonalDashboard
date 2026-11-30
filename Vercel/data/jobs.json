@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30T18:50:17Z",
+  "generatedAt": "2026-11-30T19:00:20Z",
   "totalOpen": 1486,
   "totalNewgrad": 237,
   "totalOther": 1249,
@@ -14,7 +14,7 @@
       "datePosted": 1796063178,
       "source": "aggregator",
       "season": "Summer",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "simplify:b859cb5c-c129-4a1c-a146-d93615b28d5e",
@@ -25,7 +25,7 @@
       "datePosted": 1796061858,
       "source": "aggregator",
       "season": "Summer",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "simplify:1c1d1053-6ffa-43f0-8fe4-21b66be6900b",
@@ -36,6 +36,50 @@
       "datePosted": 1796060224,
       "source": "aggregator",
       "season": "Summer",
+      "isNew": false
+    },
+    {
+      "id": "newgrad-jobs:6b0db9f3c5b0bc482623dfa8",
+      "company": "Garmin",
+      "title": "Embedded Software Engineer Intern (Audio Products)",
+      "url": "https://jobright.ai/jobs/info/6b0db9f3c5b0bc482623dfa8",
+      "location": "Portland, OR",
+      "datePosted": 1796032883,
+      "source": "newgrad-jobs",
+      "season": null,
+      "isNew": true
+    },
+    {
+      "id": "newgrad-jobs:6afc85983786d28f21459c37",
+      "company": "John Deere",
+      "title": "Software Engineer Job Details | John Deere",
+      "url": "https://jobright.ai/jobs/info/6afc85983786d28f21459c37",
+      "location": "Moline, IL",
+      "datePosted": 1796032072,
+      "source": "newgrad-jobs",
+      "season": null,
+      "isNew": false
+    },
+    {
+      "id": "newgrad-jobs:6b0db47439539c788e6db24b",
+      "company": "Blacksmith",
+      "title": "Software Engineering Intern",
+      "url": "https://jobright.ai/jobs/info/6b0db47439539c788e6db24b",
+      "location": "New York, NY",
+      "datePosted": 1796031476,
+      "source": "newgrad-jobs",
+      "season": null,
+      "isNew": true
+    },
+    {
+      "id": "newgrad-jobs:6afb1d2d04af1c9f075c401e",
+      "company": "IBM",
+      "title": "Data Engineer-Data Integration",
+      "url": "https://jobright.ai/jobs/info/6afb1d2d04af1c9f075c401e",
+      "location": "Paramus, NJ",
+      "datePosted": 1796030894,
+      "source": "newgrad-jobs",
+      "season": null,
       "isNew": false
     },
     {
@@ -50,6 +94,17 @@
       "isNew": false
     },
     {
+      "id": "newgrad-jobs:6a510d9eae4052672fe966f4",
+      "company": "Accenture Federal Services",
+      "title": "ServiceNow Developer",
+      "url": "https://jobright.ai/jobs/info/6a510d9eae4052672fe966f4",
+      "location": "Fort Belvoir, VA",
+      "datePosted": 1796030441,
+      "source": "newgrad-jobs",
+      "season": null,
+      "isNew": true
+    },
+    {
       "id": "newgrad-jobs:6b0db019f91499900ee5867f",
       "company": "Infosys",
       "title": "Java full stack developer",
@@ -59,6 +114,17 @@
       "source": "newgrad-jobs",
       "season": null,
       "isNew": false
+    },
+    {
+      "id": "newgrad-jobs:6af16b1a457d636c09131245",
+      "company": "National Grid",
+      "title": "Summer 2027 Intern Program:  Machine Learning Engineering - Brooklyn, NY",
+      "url": "https://jobright.ai/jobs/info/6af16b1a457d636c09131245",
+      "location": "Brooklyn, NY",
+      "datePosted": 1796029988,
+      "source": "newgrad-jobs",
+      "season": "Summer 2027",
+      "isNew": true
     },
     {
       "id": "newgrad-jobs:6b0da81af91499900ee582ad",
@@ -83,6 +149,28 @@
       "isNew": false
     },
     {
+      "id": "newgrad-jobs:6b0d9e39c5b0bc482623ccdf",
+      "company": "SpaceX",
+      "title": "Site Reliability Engineer, Observability (Starlink)",
+      "url": "https://jobright.ai/jobs/info/6b0d9e39c5b0bc482623ccdf",
+      "location": "Redmond, WA",
+      "datePosted": 1796028845,
+      "source": "newgrad-jobs",
+      "season": null,
+      "isNew": false
+    },
+    {
+      "id": "newgrad-jobs:6b0db76df91499900ee58c24",
+      "company": "Dairyland Power Cooperative",
+      "title": "Intern, Software Engineering",
+      "url": "https://jobright.ai/jobs/info/6b0db76df91499900ee58c24",
+      "location": "La Crosse, WI",
+      "datePosted": 1796028683,
+      "source": "newgrad-jobs",
+      "season": null,
+      "isNew": true
+    },
+    {
       "id": "newgrad-jobs:6b0da76d621caf01dbd9d1c6",
       "company": "TikTok",
       "title": "Software Engineer (Multiple Positions)",
@@ -102,17 +190,6 @@
       "datePosted": 1796028102,
       "source": "newgrad-jobs",
       "season": "Summer 2027",
-      "isNew": false
-    },
-    {
-      "id": "newgrad-jobs:6b0d9e39c5b0bc482623ccdf",
-      "company": "SpaceX",
-      "title": "Site Reliability Engineer, Observability (Starlink)",
-      "url": "https://jobright.ai/jobs/info/6b0d9e39c5b0bc482623ccdf",
-      "location": "Redmond, WA",
-      "datePosted": 1796028095,
-      "source": "newgrad-jobs",
-      "season": null,
       "isNew": false
     },
     {
@@ -237,6 +314,17 @@
       "isNew": false
     },
     {
+      "id": "newgrad-jobs:6a2a24310c4972328e7e70ef",
+      "company": "Neuralink",
+      "title": "Embedded Software Engineer, Implant Embedded Systems",
+      "url": "https://jobright.ai/jobs/info/6a2a24310c4972328e7e70ef",
+      "location": "Austin, TX",
+      "datePosted": 1796018140,
+      "source": "newgrad-jobs",
+      "season": null,
+      "isNew": true
+    },
+    {
       "id": "newgrad-jobs:6ab6d5a581e327c4bf20165f",
       "company": "PathAI",
       "title": "Software Engineer I, Fullstack",
@@ -254,17 +342,6 @@
       "url": "https://jobright.ai/jobs/info/6a0f484f83d714428981e3d4",
       "location": "South San Francisco, CA",
       "datePosted": 1796015201,
-      "source": "newgrad-jobs",
-      "season": null,
-      "isNew": false
-    },
-    {
-      "id": "newgrad-jobs:6a2a2599c07d4b6ae1c44369",
-      "company": "Neuralink",
-      "title": "Embedded Software Engineer, Implant Embedded Systems",
-      "url": "https://jobright.ai/jobs/info/6a2a2599c07d4b6ae1c44369",
-      "location": "South San Francisco, CA",
-      "datePosted": 1796013457,
       "source": "newgrad-jobs",
       "season": null,
       "isNew": false
@@ -556,17 +633,6 @@
       "isNew": false
     },
     {
-      "id": "newgrad-jobs:6b0da2d74ecd54c2a7ec9488",
-      "company": "Boeing",
-      "title": "Entry-Level Software Engineer\u2013Developer",
-      "url": "https://jobright.ai/jobs/info/6b0da2d74ecd54c2a7ec9488",
-      "location": "Richardson, TX",
-      "datePosted": 1795968000,
-      "source": "newgrad-jobs",
-      "season": null,
-      "isNew": false
-    },
-    {
       "id": "newgrad-jobs:6b0dad02f91499900ee58557",
       "company": "GE Aerospace",
       "title": "GE Aviation Associate Embedded Systems Engineer (Bohemia, NY)",
@@ -576,6 +642,28 @@
       "source": "newgrad-jobs",
       "season": null,
       "isNew": false
+    },
+    {
+      "id": "newgrad-jobs:6b0db47cc5b0bc482623db62",
+      "company": "Northrop Grumman",
+      "title": "2027 Software Engineer Dulles VA",
+      "url": "https://jobright.ai/jobs/info/6b0db47cc5b0bc482623db62",
+      "location": "Dulles, VA; McLean, VA",
+      "datePosted": 1795968000,
+      "source": "newgrad-jobs",
+      "season": null,
+      "isNew": true
+    },
+    {
+      "id": "newgrad-jobs:6b0dafb6621caf01dbd9d624",
+      "company": "Boeing",
+      "title": "Entry-Level Software Engineer\u2013Developer",
+      "url": "https://jobright.ai/jobs/info/6b0dafb6621caf01dbd9d624",
+      "location": "Richardson, TX",
+      "datePosted": 1795968000,
+      "source": "newgrad-jobs",
+      "season": null,
+      "isNew": true
     },
     {
       "id": "newgrad-jobs:6b0dac36621caf01dbd9d4a5",
@@ -619,94 +707,6 @@
       "datePosted": 1795962881,
       "source": "newgrad-jobs",
       "season": null,
-      "isNew": false
-    },
-    {
-      "id": "newgrad-jobs:6a5f65eab0f20036bc630b44",
-      "company": "Palantir",
-      "title": "Software Engineer - Apollo Platform",
-      "url": "https://jobright.ai/jobs/info/6a5f65eab0f20036bc630b44",
-      "location": "New York, NY",
-      "datePosted": 1795962853,
-      "source": "newgrad-jobs",
-      "season": null,
-      "isNew": false
-    },
-    {
-      "id": "newgrad-jobs:6ab6caed81e327c4bf20131a",
-      "company": "Motorola Solutions",
-      "title": "Software Engineer Intern - Summer 2027",
-      "url": "https://jobright.ai/jobs/info/6ab6caed81e327c4bf20131a",
-      "location": "Elgin, IL",
-      "datePosted": 1795947262,
-      "source": "newgrad-jobs",
-      "season": "Summer 2027",
-      "isNew": false
-    },
-    {
-      "id": "newgrad-jobs:6ab5549bc6fe0dec811a07fe",
-      "company": "Enterprise Fleet Management",
-      "title": "Intern - Data Engineer (EFM IT), Summer 2027",
-      "url": "https://jobright.ai/jobs/info/6ab5549bc6fe0dec811a07fe",
-      "location": "St. Louis, MO",
-      "datePosted": 1795942734,
-      "source": "newgrad-jobs",
-      "season": "Summer 2027",
-      "isNew": true
-    },
-    {
-      "id": "newgrad-jobs:6a47509d971cd25b06f91b8b",
-      "company": "Obsidian Security",
-      "title": "Software Engineer - AI Security Product",
-      "url": "https://jobright.ai/jobs/info/6a47509d971cd25b06f91b8b",
-      "location": "Palo Alto, CA",
-      "datePosted": 1795942081,
-      "source": "newgrad-jobs",
-      "season": null,
-      "isNew": false
-    },
-    {
-      "id": "newgrad-jobs:6a62c9fb1ed5b0056a938b94",
-      "company": "QuEra Computing Inc.",
-      "title": "Scientific Software Engineer - Developer Experience",
-      "url": "https://jobright.ai/jobs/info/6a62c9fb1ed5b0056a938b94",
-      "location": "Boston, MA",
-      "datePosted": 1795939237,
-      "source": "newgrad-jobs",
-      "season": null,
-      "isNew": false
-    },
-    {
-      "id": "newgrad-jobs:6a9e2d6775edfa11b471070d",
-      "company": "IBM",
-      "title": "Intern Data Engineer - Data Services - 2027",
-      "url": "https://jobright.ai/jobs/info/6a9e2d6775edfa11b471070d",
-      "location": "Baton Rouge, LA",
-      "datePosted": 1795939047,
-      "source": "newgrad-jobs",
-      "season": null,
-      "isNew": false
-    },
-    {
-      "id": "newgrad-jobs:6b0c48a9de8d0a95e27da56e",
-      "company": "Microsoft",
-      "title": "Software Engineer - CTJ - Top Secret",
-      "url": "https://jobright.ai/jobs/info/6b0c48a9de8d0a95e27da56e",
-      "location": "Reston, VA",
-      "datePosted": 1795938345,
-      "source": "newgrad-jobs",
-      "season": null,
-      "isNew": false
-    },
-    {
-      "id": "newgrad-jobs:6ab5bc02b3db59402d0fecc2",
-      "company": "Amazon",
-      "title": "Software Development Engineer Intern - Summer 2027 (USA) , Amazon Dedicated Cloud (ADC)",
-      "url": "https://jobright.ai/jobs/info/6ab5bc02b3db59402d0fecc2",
-      "location": "Jessup, MD; Seattle, WA; Arlington, VA; Denver, CO",
-      "datePosted": 1795935857,
-      "source": "newgrad-jobs",
-      "season": "Summer 2027",
       "isNew": false
     },
     {
