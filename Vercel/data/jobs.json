@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-11-30T21:30:18Z",
-  "totalOpen": 1504,
+  "generatedAt": "2026-11-30T21:40:16Z",
+  "totalOpen": 1501,
   "totalNewgrad": 255,
-  "totalOther": 1249,
+  "totalOther": 1246,
   "source": "job-alerts (SimplifyJobs / vanshb03) + newgrad-jobs.com",
   "items": [
     {
@@ -1139,17 +1139,6 @@
       "isNew": false
     },
     {
-      "id": "simplify:0e3c923c-bece-473a-bc86-752ab836e558",
-      "company": "Gusto",
-      "title": "Economics Research Intern",
-      "url": "https://job-boards.greenhouse.io/gusto/jobs/8400148",
-      "location": "SF",
-      "datePosted": 1795198770,
-      "source": "aggregator",
-      "season": null,
-      "isNew": false
-    },
-    {
       "id": "simplify:0e961056-83ab-48ac-b418-5d457f9c4031",
       "company": "L3Harris",
       "title": "Associate Embedded Software Engineer",
@@ -1323,6 +1312,17 @@
       "datePosted": 1795045790,
       "source": "aggregator",
       "season": null,
+      "isNew": false
+    },
+    {
+      "id": "simplify:e529c65c-8dcb-4357-b569-f601c04b1677",
+      "company": "Microsoft",
+      "title": "Research Intern, Computer Vision and Deep Learning",
+      "url": "https://go.vansh.nyc/1Cv",
+      "location": "Redmond, WA",
+      "datePosted": 1795040940,
+      "source": "aggregator",
+      "season": "Summer",
       "isNew": false
     }
   ]
