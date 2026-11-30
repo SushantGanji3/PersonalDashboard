@@ -1,10 +1,21 @@
 {
-  "generatedAt": "2026-11-30T05:40:17Z",
-  "totalOpen": 1494,
-  "totalNewgrad": 232,
+  "generatedAt": "2026-11-30T05:50:19Z",
+  "totalOpen": 1493,
+  "totalNewgrad": 231,
   "totalOther": 1262,
   "source": "job-alerts (SimplifyJobs / vanshb03) + newgrad-jobs.com",
   "items": [
+    {
+      "id": "newgrad-jobs:6ac2ba000e027c0f3b3a55db",
+      "company": "TikTok",
+      "title": "AI Infrastructure Engineer Intern (Compute Efficiency & Scheduling) - 2027 Summer",
+      "url": "https://jobright.ai/jobs/info/6ac2ba000e027c0f3b3a55db",
+      "location": "Seattle, WA",
+      "datePosted": 1795984915,
+      "source": "newgrad-jobs",
+      "season": "Summer 2027",
+      "isNew": true
+    },
     {
       "id": "newgrad-jobs:6b0cc6a8ab74e9fc7aef1de5",
       "company": "Tesla",
@@ -512,28 +523,6 @@
       "isNew": false
     },
     {
-      "id": "newgrad-jobs:6a760ceda26ccc369f8336e0",
-      "company": "Varda Space",
-      "title": "Site Reliability Internship - Spring 2027",
-      "url": "https://jobright.ai/jobs/info/6a760ceda26ccc369f8336e0",
-      "location": "El Segundo, CA",
-      "datePosted": 1795856313,
-      "source": "newgrad-jobs",
-      "season": "Spring 2027",
-      "isNew": false
-    },
-    {
-      "id": "newgrad-jobs:6b0b043d2baa9fb07ea4ab23",
-      "company": "TikTok",
-      "title": "Multi-Cloud CDN Scheduling Platform Engineer Intern (CDN Platform) - 2027 Summer",
-      "url": "https://jobright.ai/jobs/info/6b0b043d2baa9fb07ea4ab23",
-      "location": "Seattle, WA",
-      "datePosted": 1795855293,
-      "source": "newgrad-jobs",
-      "season": "Summer 2027",
-      "isNew": false
-    },
-    {
       "id": "newgrad-jobs:6aeec0ba40b5de2d2b30e5e4",
       "company": "Amazon",
       "title": "Software Development Engineer, Platform Engineering & Emerging Technology",
@@ -661,6 +650,17 @@
       "url": "https://jobright.ai/jobs/info/6ab17988f9692ca98b049dc5",
       "location": "Yorktown Heights, NY; San Jose, CA; Cambridge, MA",
       "datePosted": 1795844725,
+      "source": "newgrad-jobs",
+      "season": null,
+      "isNew": false
+    },
+    {
+      "id": "newgrad-jobs:6a45e399076271587529e3b5",
+      "company": "Anduril",
+      "title": "Mission Software Engineer, EW",
+      "url": "https://jobright.ai/jobs/info/6a45e399076271587529e3b5",
+      "location": "Costa Mesa, CA",
+      "datePosted": 1795844137,
       "source": "newgrad-jobs",
       "season": null,
       "isNew": false
