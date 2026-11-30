@@ -1,10 +1,21 @@
 {
-  "generatedAt": "2026-11-30T17:10:18Z",
-  "totalOpen": 1488,
-  "totalNewgrad": 239,
+  "generatedAt": "2026-11-30T17:20:17Z",
+  "totalOpen": 1490,
+  "totalNewgrad": 241,
   "totalOther": 1249,
   "source": "job-alerts (SimplifyJobs / vanshb03) + newgrad-jobs.com",
   "items": [
+    {
+      "id": "newgrad-jobs:6b0da76d621caf01dbd9d1c6",
+      "company": "TikTok",
+      "title": "Software Engineer (Multiple Positions)",
+      "url": "https://jobright.ai/jobs/info/6b0da76d621caf01dbd9d1c6",
+      "location": "San Jose, CA",
+      "datePosted": 1796028141,
+      "source": "newgrad-jobs",
+      "season": null,
+      "isNew": true
+    },
     {
       "id": "newgrad-jobs:6b0da7462899ca3847388ce7",
       "company": "TikTok",
@@ -14,6 +25,17 @@
       "datePosted": 1796028102,
       "source": "newgrad-jobs",
       "season": "Summer 2027",
+      "isNew": false
+    },
+    {
+      "id": "newgrad-jobs:6b0da36639539c788e6da816",
+      "company": "John Deere",
+      "title": "Software Engineer",
+      "url": "https://jobright.ai/jobs/info/6b0da36639539c788e6da816",
+      "location": "Urbandale, IA",
+      "datePosted": 1796027110,
+      "source": "newgrad-jobs",
+      "season": null,
       "isNew": true
     },
     {
@@ -457,6 +479,50 @@
       "isNew": false
     },
     {
+      "id": "newgrad-jobs:6b0da5eb39539c788e6da943",
+      "company": "Comcast",
+      "title": "Machine Learning Engineer 1",
+      "url": "https://jobright.ai/jobs/info/6b0da5eb39539c788e6da943",
+      "location": "New York, NY",
+      "datePosted": 1795968000,
+      "source": "newgrad-jobs",
+      "season": null,
+      "isNew": true
+    },
+    {
+      "id": "newgrad-jobs:6b0da88239539c788e6dab5d",
+      "company": "RTX",
+      "title": "Software Engineer I (Onsite)",
+      "url": "https://jobright.ai/jobs/info/6b0da88239539c788e6dab5d",
+      "location": "Cedar Rapids, IA",
+      "datePosted": 1795968000,
+      "source": "newgrad-jobs",
+      "season": null,
+      "isNew": true
+    },
+    {
+      "id": "newgrad-jobs:6b0da81af91499900ee582ad",
+      "company": "RTX",
+      "title": "Full Stack Software Engineer I (Onsite)",
+      "url": "https://jobright.ai/jobs/info/6b0da81af91499900ee582ad",
+      "location": "San Diego, CA",
+      "datePosted": 1795968000,
+      "source": "newgrad-jobs",
+      "season": null,
+      "isNew": true
+    },
+    {
+      "id": "newgrad-jobs:6b0da2d74ecd54c2a7ec9488",
+      "company": "Boeing",
+      "title": "Entry-Level Software Engineer\u2013Developer",
+      "url": "https://jobright.ai/jobs/info/6b0da2d74ecd54c2a7ec9488",
+      "location": "Richardson, TX",
+      "datePosted": 1795968000,
+      "source": "newgrad-jobs",
+      "season": null,
+      "isNew": true
+    },
+    {
       "id": "newgrad-jobs:6af34a597c81de7a524be02e",
       "company": "Palantir",
       "title": "Software Engineer, Internship - Connectivity Platform and Product",
@@ -608,72 +674,6 @@
       "datePosted": 1795932567,
       "source": "newgrad-jobs",
       "season": null,
-      "isNew": false
-    },
-    {
-      "id": "newgrad-jobs:6a9e2d4a27c94c3d5a1cb631",
-      "company": "IBM",
-      "title": "Intern Application Developer \u2013 Adobe - 2027",
-      "url": "https://jobright.ai/jobs/info/6a9e2d4a27c94c3d5a1cb631",
-      "location": "Buffalo, NY",
-      "datePosted": 1795932166,
-      "source": "newgrad-jobs",
-      "season": null,
-      "isNew": false
-    },
-    {
-      "id": "newgrad-jobs:6ad241b05290d4375c4518ef",
-      "company": "The Waldinger Corporation",
-      "title": "Intern - Software Engineering",
-      "url": "https://jobright.ai/jobs/info/6ad241b05290d4375c4518ef",
-      "location": "Des Moines, IA",
-      "datePosted": 1795929927,
-      "source": "newgrad-jobs",
-      "season": null,
-      "isNew": false
-    },
-    {
-      "id": "newgrad-jobs:6a07b5bd939a5f01db952f55",
-      "company": "Neuralink",
-      "title": "Software Engineer Intern, Infrastructure",
-      "url": "https://jobright.ai/jobs/info/6a07b5bd939a5f01db952f55",
-      "location": "Fremont, CA",
-      "datePosted": 1795929027,
-      "source": "newgrad-jobs",
-      "season": null,
-      "isNew": false
-    },
-    {
-      "id": "newgrad-jobs:6a545587d007ee02d95fe785",
-      "company": "Neuralink",
-      "title": "Software Engineer Intern, Robotics",
-      "url": "https://jobright.ai/jobs/info/6a545587d007ee02d95fe785",
-      "location": "Austin, TX; South San Francisco, CA",
-      "datePosted": 1795928822,
-      "source": "newgrad-jobs",
-      "season": null,
-      "isNew": false
-    },
-    {
-      "id": "newgrad-jobs:683df139abb1ff44979fe7bb",
-      "company": "Neuralink",
-      "title": "Software Engineer, BCI Applications",
-      "url": "https://jobright.ai/jobs/info/683df139abb1ff44979fe7bb",
-      "location": "Fremont, CA",
-      "datePosted": 1795928402,
-      "source": "newgrad-jobs",
-      "season": null,
-      "isNew": false
-    },
-    {
-      "id": "newgrad-jobs:6a701a18160eda5948e8d487",
-      "company": "TikTok",
-      "title": "Research Engineer Intern, Agentic Systems & AI Infrastructure  (TikTok-Generalized Arch) - 2027 Summer",
-      "url": "https://jobright.ai/jobs/info/6a701a18160eda5948e8d487",
-      "location": "Seattle, WA",
-      "datePosted": 1795926534,
-      "source": "newgrad-jobs",
-      "season": "Summer 2027",
       "isNew": false
     },
     {
