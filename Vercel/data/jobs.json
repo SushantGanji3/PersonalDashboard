@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-11-30T23:40:16Z",
-  "totalOpen": 1504,
-  "totalNewgrad": 253,
+  "generatedAt": "2026-11-30T23:50:17Z",
+  "totalOpen": 1497,
+  "totalNewgrad": 246,
   "totalOther": 1251,
   "source": "job-alerts (SimplifyJobs / vanshb03) + newgrad-jobs.com",
   "items": [
@@ -14,7 +14,7 @@
       "datePosted": 1796080247,
       "source": "aggregator",
       "season": null,
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "simplify:13c18aad-cb5f-4813-afbc-9c31ac3ab811",
@@ -36,7 +36,7 @@
       "datePosted": 1796079878,
       "source": "aggregator",
       "season": null,
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "simplify:fad42810-a923-4aaa-8d2b-24a69ca14bba",
@@ -72,34 +72,12 @@
       "isNew": false
     },
     {
-      "id": "newgrad-jobs:6b0ddf53f91499900ee5a55b",
-      "company": "Spectrum",
-      "title": "2027 Summer Intern: Software Engineer",
-      "url": "https://jobright.ai/jobs/info/6b0ddf53f91499900ee5a55b",
-      "location": "Greenwood Village, CO",
-      "datePosted": 1796049676,
-      "source": "newgrad-jobs",
-      "season": "Summer 2027",
-      "isNew": false
-    },
-    {
-      "id": "newgrad-jobs:6afb613304af1c9f075c7654",
-      "company": "Quest Analytics\u00ae,LLC",
-      "title": "Software Engineer Intern - C#, ASP.NET - Summer 2027 in Kansas City",
-      "url": "https://jobright.ai/jobs/info/6afb613304af1c9f075c7654",
-      "location": "Overland Park, KS",
-      "datePosted": 1796049304,
-      "source": "newgrad-jobs",
-      "season": "Summer 2027",
-      "isNew": true
-    },
-    {
-      "id": "newgrad-jobs:6b0df9e12899ca384738c0f4",
-      "company": "MANTECH",
-      "title": "C++ Developer Intern",
-      "url": "https://jobright.ai/jobs/info/6b0df9e12899ca384738c0f4",
-      "location": "Lexington Park, MD",
-      "datePosted": 1796049249,
+      "id": "newgrad-jobs:6b0dfaedc5b0bc48262406f4",
+      "company": "SpaceX",
+      "title": "Infrastructure Engineer (Starlink)",
+      "url": "https://jobright.ai/jobs/info/6b0dfaedc5b0bc48262406f4",
+      "location": "Redmond, WA",
+      "datePosted": 1796049517,
       "source": "newgrad-jobs",
       "season": null,
       "isNew": true
@@ -116,12 +94,12 @@
       "isNew": false
     },
     {
-      "id": "newgrad-jobs:6afe5e728cffea7c97c923c3",
-      "company": "Trimble Inc.",
-      "title": "Software Engineering Intern",
-      "url": "https://jobright.ai/jobs/info/6afe5e728cffea7c97c923c3",
-      "location": "Westminster, CO; Atlanta, GA; Portsmouth, NH; Knoxville, TN; Sunnyvale, CA; Dayton, OH; Lake Oswego, OR; Princeton, NJ",
-      "datePosted": 1796048749,
+      "id": "newgrad-jobs:6b071cfe08b131a5c6577d4b",
+      "company": "Baltimore County Public Schools",
+      "title": "Enterprise Resource Planning, Business Systems Software Engineer",
+      "url": "https://jobright.ai/jobs/info/6b071cfe08b131a5c6577d4b",
+      "location": "Towson, MD",
+      "datePosted": 1796048842,
       "source": "newgrad-jobs",
       "season": null,
       "isNew": false
@@ -149,17 +127,6 @@
       "isNew": false
     },
     {
-      "id": "newgrad-jobs:6b0dbe114ecd54c2a7eca624",
-      "company": "Stand",
-      "title": "Applied Science Software Engineering Intern, Summer 2027",
-      "url": "https://jobright.ai/jobs/info/6b0dbe114ecd54c2a7eca624",
-      "location": "San Francisco, CA",
-      "datePosted": 1796048075,
-      "source": "newgrad-jobs",
-      "season": "Summer 2027",
-      "isNew": false
-    },
-    {
       "id": "newgrad-jobs:6b0df4a6f91499900ee5b1e7",
       "company": "Akina, Inc",
       "title": "Software Engineer 0, 1, or 2 / System Engineer 1 or 2 - (Python, Kubernetes, Docker)",
@@ -180,17 +147,6 @@
       "source": "newgrad-jobs",
       "season": null,
       "isNew": false
-    },
-    {
-      "id": "newgrad-jobs:6b0dd88a39539c788e6dc87f",
-      "company": "Arkansas Blue Cross and Blue Shield",
-      "title": "Federal Employee Program Developer Intern",
-      "url": "https://jobright.ai/jobs/info/6b0dd88a39539c788e6dc87f",
-      "location": "Little Rock, AR",
-      "datePosted": 1796047742,
-      "source": "newgrad-jobs",
-      "season": null,
-      "isNew": true
     },
     {
       "id": "newgrad-jobs:6b0df620c5b0bc4826240463",
@@ -644,6 +600,17 @@
       "isNew": false
     },
     {
+      "id": "newgrad-jobs:6b0dbe114ecd54c2a7eca624",
+      "company": "Stand",
+      "title": "Applied Science Software Engineering Intern, Summer 2027",
+      "url": "https://jobright.ai/jobs/info/6b0dbe114ecd54c2a7eca624",
+      "location": "San Francisco, CA",
+      "datePosted": 1796033937,
+      "source": "newgrad-jobs",
+      "season": "Summer 2027",
+      "isNew": false
+    },
+    {
       "id": "newgrad-jobs:6b0dbc0b621caf01dbd9debc",
       "company": "Anduril",
       "title": "2027 Business Systems Engineer Intern - AES",
@@ -727,6 +694,39 @@
       "url": "https://jobright.ai/jobs/info/6b0db019f91499900ee5867f",
       "location": "Jersey City, NJ",
       "datePosted": 1796030361,
+      "source": "newgrad-jobs",
+      "season": null,
+      "isNew": false
+    },
+    {
+      "id": "newgrad-jobs:6af16b1a457d636c09131245",
+      "company": "National Grid",
+      "title": "Summer 2027 Intern Program:  Machine Learning Engineering - Brooklyn, NY",
+      "url": "https://jobright.ai/jobs/info/6af16b1a457d636c09131245",
+      "location": "Brooklyn, NY",
+      "datePosted": 1796029988,
+      "source": "newgrad-jobs",
+      "season": "Summer 2027",
+      "isNew": false
+    },
+    {
+      "id": "newgrad-jobs:6b0da81af91499900ee582ad",
+      "company": "RTX",
+      "title": "Full Stack Software Engineer I (Onsite)",
+      "url": "https://jobright.ai/jobs/info/6b0da81af91499900ee582ad",
+      "location": "San Diego, CA",
+      "datePosted": 1796029386,
+      "source": "newgrad-jobs",
+      "season": null,
+      "isNew": false
+    },
+    {
+      "id": "newgrad-jobs:6b0d9e39c5b0bc482623ccdf",
+      "company": "SpaceX",
+      "title": "Site Reliability Engineer, Observability (Starlink)",
+      "url": "https://jobright.ai/jobs/info/6b0d9e39c5b0bc482623ccdf",
+      "location": "Redmond, WA",
+      "datePosted": 1796028845,
       "source": "newgrad-jobs",
       "season": null,
       "isNew": false
