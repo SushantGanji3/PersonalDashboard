@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-01T08:10:18Z",
-  "totalOpen": 1505,
-  "totalNewgrad": 265,
+  "generatedAt": "2026-12-01T08:20:17Z",
+  "totalOpen": 1503,
+  "totalNewgrad": 263,
   "totalOther": 1240,
   "source": "job-alerts (SimplifyJobs / vanshb03) + newgrad-jobs.com",
   "items": [
@@ -91,7 +91,7 @@
       "datePosted": 1796077372,
       "source": "newgrad-jobs",
       "season": "Summer 2027",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "newgrad-jobs:6b0e64c500902d857e8b017c",
@@ -100,17 +100,6 @@
       "url": "https://jobright.ai/jobs/info/6b0e64c500902d857e8b017c",
       "location": "San Francisco, CA",
       "datePosted": 1796076613,
-      "source": "newgrad-jobs",
-      "season": null,
-      "isNew": false
-    },
-    {
-      "id": "newgrad-jobs:6b0e63f1fdad843b97fdcd42",
-      "company": "Philo Homes",
-      "title": "Machine Learning Engineer Intern\uff08English-Mandarin\uff09",
-      "url": "https://jobright.ai/jobs/info/6b0e63f1fdad843b97fdcd42",
-      "location": "United States",
-      "datePosted": 1796076401,
       "source": "newgrad-jobs",
       "season": null,
       "isNew": false
@@ -760,6 +749,17 @@
       "url": "https://jobright.ai/jobs/info/6b0db9f3c5b0bc482623dfa8",
       "location": "Portland, OR",
       "datePosted": 1796049127,
+      "source": "newgrad-jobs",
+      "season": null,
+      "isNew": false
+    },
+    {
+      "id": "newgrad-jobs:6b0df8c4c5b0bc4826240563",
+      "company": "Veeva Systems",
+      "title": "Software Engineer in Test",
+      "url": "https://jobright.ai/jobs/info/6b0df8c4c5b0bc4826240563",
+      "location": "United States",
+      "datePosted": 1796048964,
       "source": "newgrad-jobs",
       "season": null,
       "isNew": false
