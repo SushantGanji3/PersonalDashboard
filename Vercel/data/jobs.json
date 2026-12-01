@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-01T03:30:18Z",
-  "totalOpen": 1512,
-  "totalNewgrad": 260,
-  "totalOther": 1252,
+  "generatedAt": "2026-12-01T03:40:16Z",
+  "totalOpen": 1513,
+  "totalNewgrad": 262,
+  "totalOther": 1251,
   "source": "job-alerts (SimplifyJobs / vanshb03) + newgrad-jobs.com",
   "items": [
     {
@@ -15,6 +15,17 @@
       "source": "aggregator",
       "season": "Summer",
       "isNew": false
+    },
+    {
+      "id": "simplify:764cf40b-f340-4e08-b750-522b43d29670",
+      "company": "Meta AI",
+      "title": "Research Scientist Intern - Multimodal Agentic Post-Training",
+      "url": "https://www.metacareers.com/jobs/4748097332169551",
+      "location": "Menlo Park, CA, NYC",
+      "datePosted": 1796094029,
+      "source": "aggregator",
+      "season": null,
+      "isNew": true
     },
     {
       "id": "simplify:e7051786-cf6c-4d11-8d89-9ede435263e4",
@@ -50,6 +61,17 @@
       "isNew": false
     },
     {
+      "id": "newgrad-jobs:6b0e34024029c9324c3de320",
+      "company": "TikTok",
+      "title": "Software Engineer - Intern (CIS) - 2027 Start",
+      "url": "https://jobright.ai/jobs/info/6b0e34024029c9324c3de320",
+      "location": "San Jose, CA",
+      "datePosted": 1796064130,
+      "source": "newgrad-jobs",
+      "season": null,
+      "isNew": true
+    },
+    {
       "id": "newgrad-jobs:6b0e32f79239b387cae18797",
       "company": "Solidigm",
       "title": "AI Software Engineer Intern",
@@ -80,7 +102,7 @@
       "datePosted": 1796062331,
       "source": "newgrad-jobs",
       "season": null,
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "newgrad-jobs:6b0e2cb3ec821a4c6c7150b3",
@@ -91,7 +113,7 @@
       "datePosted": 1796062259,
       "source": "newgrad-jobs",
       "season": null,
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "newgrad-jobs:6b0e2c55ec821a4c6c715091",
@@ -102,7 +124,7 @@
       "datePosted": 1796062165,
       "source": "newgrad-jobs",
       "season": null,
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "simplify:b859cb5c-c129-4a1c-a146-d93615b28d5e",
@@ -125,6 +147,17 @@
       "source": "newgrad-jobs",
       "season": null,
       "isNew": false
+    },
+    {
+      "id": "newgrad-jobs:6ada916e950ef68d51858f50",
+      "company": "HDR",
+      "title": "Software Engineer",
+      "url": "https://jobright.ai/jobs/info/6ada916e950ef68d51858f50",
+      "location": "Omaha, NE; St. Louis, MO; Minneapolis, MN; Seattle, WA; Salt Lake City, UT",
+      "datePosted": 1796060506,
+      "source": "newgrad-jobs",
+      "season": null,
+      "isNew": true
     },
     {
       "id": "simplify:1c1d1053-6ffa-43f0-8fe4-21b66be6900b",
@@ -721,28 +754,6 @@
       "isNew": false
     },
     {
-      "id": "newgrad-jobs:6b0e2b86f91499900ee5c8f1",
-      "company": "Zone Gaming",
-      "title": "Software Engineer Intern",
-      "url": "https://jobright.ai/jobs/info/6b0e2b86f91499900ee5c8f1",
-      "location": "United States",
-      "datePosted": 1796047507,
-      "source": "newgrad-jobs",
-      "season": null,
-      "isNew": false
-    },
-    {
-      "id": "newgrad-jobs:6b0df296f91499900ee5b0fe",
-      "company": "Ralliant",
-      "title": "Software Engineering Intern (Summer 2027)",
-      "url": "https://jobright.ai/jobs/info/6b0df296f91499900ee5b0fe",
-      "location": "Beaverton, OR",
-      "datePosted": 1796047382,
-      "source": "newgrad-jobs",
-      "season": "Summer 2027",
-      "isNew": false
-    },
-    {
       "id": "simplify:48e8168b-7e6c-4ca6-8ad9-db092de378b5",
       "company": "Northrop Grumman",
       "title": "New Grad 2027: Software Engineer",
@@ -782,17 +793,6 @@
       "url": "https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-Utah-Roy/XMLNAME-2027-Associate-Embedded-Software-Engineer---Roy-UT_R10262293-1",
       "location": "Roy, UT",
       "datePosted": 1795996800,
-      "source": "aggregator",
-      "season": null,
-      "isNew": false
-    },
-    {
-      "id": "simplify:f11a83b2-59da-43ef-9f7c-3b67a7e3411c",
-      "company": "Cisco",
-      "title": "Software Engineer",
-      "url": "https://careers.cisco.com/global/en/job/2030715",
-      "location": "Research Triangle Park, Durham, NC",
-      "datePosted": 1795679710,
       "source": "aggregator",
       "season": null,
       "isNew": false
