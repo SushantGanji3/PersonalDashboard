@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-01T03:20:17Z",
-  "totalOpen": 1513,
-  "totalNewgrad": 261,
+  "generatedAt": "2026-12-01T03:30:18Z",
+  "totalOpen": 1512,
+  "totalNewgrad": 260,
   "totalOther": 1252,
   "source": "job-alerts (SimplifyJobs / vanshb03) + newgrad-jobs.com",
   "items": [
@@ -14,7 +14,7 @@
       "datePosted": 1796094498,
       "source": "aggregator",
       "season": "Summer",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "simplify:e7051786-cf6c-4d11-8d89-9ede435263e4",
@@ -58,7 +58,7 @@
       "datePosted": 1796063863,
       "source": "newgrad-jobs",
       "season": null,
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "simplify:b251ec7b-f829-40c1-81e0-97f54d07609a",
@@ -70,6 +70,39 @@
       "source": "aggregator",
       "season": null,
       "isNew": false
+    },
+    {
+      "id": "newgrad-jobs:6b0e2cfb720d56dc147fae45",
+      "company": "B4Corp",
+      "title": "812337 Systems Engineer $285,000.00",
+      "url": "https://jobright.ai/jobs/info/6b0e2cfb720d56dc147fae45",
+      "location": "Chantilly, VA",
+      "datePosted": 1796062331,
+      "source": "newgrad-jobs",
+      "season": null,
+      "isNew": true
+    },
+    {
+      "id": "newgrad-jobs:6b0e2cb3ec821a4c6c7150b3",
+      "company": "B4Corp",
+      "title": "812329 Systems Engineer $300,000.00",
+      "url": "https://jobright.ai/jobs/info/6b0e2cb3ec821a4c6c7150b3",
+      "location": "Herndon, VA",
+      "datePosted": 1796062259,
+      "source": "newgrad-jobs",
+      "season": null,
+      "isNew": true
+    },
+    {
+      "id": "newgrad-jobs:6b0e2c55ec821a4c6c715091",
+      "company": "B4Corp",
+      "title": "812336 Software Engineer $300,000.00",
+      "url": "https://jobright.ai/jobs/info/6b0e2c55ec821a4c6c715091",
+      "location": "Chantilly, VA",
+      "datePosted": 1796062165,
+      "source": "newgrad-jobs",
+      "season": null,
+      "isNew": true
     },
     {
       "id": "simplify:b859cb5c-c129-4a1c-a146-d93615b28d5e",
@@ -696,7 +729,7 @@
       "datePosted": 1796047507,
       "source": "newgrad-jobs",
       "season": null,
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "newgrad-jobs:6b0df296f91499900ee5b0fe",
@@ -707,39 +740,6 @@
       "datePosted": 1796047382,
       "source": "newgrad-jobs",
       "season": "Summer 2027",
-      "isNew": false
-    },
-    {
-      "id": "newgrad-jobs:6ad64d4554bbabbab06f6799",
-      "company": "Inversion",
-      "title": "AI & Internal Tools Software Engineer - Summer Internship 2027",
-      "url": "https://jobright.ai/jobs/info/6ad64d4554bbabbab06f6799",
-      "location": "Los Angeles, CA",
-      "datePosted": 1796043953,
-      "source": "newgrad-jobs",
-      "season": "Summer",
-      "isNew": false
-    },
-    {
-      "id": "newgrad-jobs:6ad64e37e4b94611ab83d261",
-      "company": "Inversion",
-      "title": "Vehicle Software Engineer - Summer Internship 2027",
-      "url": "https://jobright.ai/jobs/info/6ad64e37e4b94611ab83d261",
-      "location": "Los Angeles, CA",
-      "datePosted": 1796043908,
-      "source": "newgrad-jobs",
-      "season": "Summer",
-      "isNew": false
-    },
-    {
-      "id": "newgrad-jobs:6ab161a3f9692ca98b0493dd",
-      "company": "Wellmark Blue Cross and Blue Shield",
-      "title": "Software Engineer Internship - Technology Healthcare Innovation",
-      "url": "https://jobright.ai/jobs/info/6ab161a3f9692ca98b0493dd",
-      "location": "Des Moines, IA",
-      "datePosted": 1796043722,
-      "source": "newgrad-jobs",
-      "season": null,
       "isNew": false
     },
     {
