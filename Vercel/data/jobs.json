@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-01T14:40:18Z",
-  "totalOpen": 1481,
-  "totalNewgrad": 248,
+  "generatedAt": "2026-12-01T14:50:16Z",
+  "totalOpen": 1482,
+  "totalNewgrad": 249,
   "totalOther": 1233,
   "source": "job-alerts (SimplifyJobs / vanshb03) + newgrad-jobs.com",
   "items": [
@@ -61,6 +61,72 @@
       "isNew": false
     },
     {
+      "id": "newgrad-jobs:6b0ed4ed8da39f9dd1b93539",
+      "company": "New York Life",
+      "title": "2027 New York Life Direct Summer Internship Program - IBM i Developer",
+      "url": "https://jobright.ai/jobs/info/6b0ed4ed8da39f9dd1b93539",
+      "location": "Tampa, FL",
+      "datePosted": 1796105325,
+      "source": "newgrad-jobs",
+      "season": "Summer",
+      "isNew": true
+    },
+    {
+      "id": "newgrad-jobs:6af2ed9e7666e3c5fb716164",
+      "company": "ION",
+      "title": "Developer",
+      "url": "https://jobright.ai/jobs/info/6af2ed9e7666e3c5fb716164",
+      "location": "Jersey City, NJ",
+      "datePosted": 1796104806,
+      "source": "newgrad-jobs",
+      "season": null,
+      "isNew": false
+    },
+    {
+      "id": "newgrad-jobs:6b0ed26eee8438c63c015d65",
+      "company": "Bandwidth Inc.",
+      "title": "Data Platform Engineer Intern - Summer 2027",
+      "url": "https://jobright.ai/jobs/info/6b0ed26eee8438c63c015d65",
+      "location": "Raleigh, NC",
+      "datePosted": 1796104686,
+      "source": "newgrad-jobs",
+      "season": "Summer 2027",
+      "isNew": true
+    },
+    {
+      "id": "newgrad-jobs:6ab1cd84d43eb922ca0c11d2",
+      "company": "Rivian",
+      "title": "Software Engineering Intern - Enterprise Applications (Spring 2027 Co-Op",
+      "url": "https://jobright.ai/jobs/info/6ab1cd84d43eb922ca0c11d2",
+      "location": "Normal, IL",
+      "datePosted": 1796104604,
+      "source": "newgrad-jobs",
+      "season": "Spring 2027",
+      "isNew": true
+    },
+    {
+      "id": "newgrad-jobs:6a2c15dafc064474905481d0",
+      "company": "The Campbell's Company",
+      "title": "Data Engineer - Operational Support (Co-op)",
+      "url": "https://jobright.ai/jobs/info/6a2c15dafc064474905481d0",
+      "location": "Camden, NJ",
+      "datePosted": 1796104598,
+      "source": "newgrad-jobs",
+      "season": null,
+      "isNew": true
+    },
+    {
+      "id": "newgrad-jobs:6ad6608352aa6152bb694a42",
+      "company": "Scale",
+      "title": "Machine Learning Research Intern (Summer 2027)",
+      "url": "https://jobright.ai/jobs/info/6ad6608352aa6152bb694a42",
+      "location": "New York, NY; San Francisco, CA",
+      "datePosted": 1796103725,
+      "source": "newgrad-jobs",
+      "season": "Summer 2027",
+      "isNew": true
+    },
+    {
       "id": "newgrad-jobs:6a5fde616e0c3c7c7d3d9a52",
       "company": "Current",
       "title": "Software Engineer, iOS",
@@ -83,14 +149,25 @@
       "isNew": false
     },
     {
-      "id": "newgrad-jobs:6ab920e53a2ec87116e28359",
-      "company": "Vertiv",
-      "title": "Software Engineering Test Intern (Summer 2027)",
-      "url": "https://jobright.ai/jobs/info/6ab920e53a2ec87116e28359",
-      "location": "Delaware, OH",
-      "datePosted": 1796100312,
+      "id": "newgrad-jobs:6b0ea482ee8438c63c014cd9",
+      "company": "TikTok",
+      "title": "Software Engineer - Graduate (CIS) - 2027 Start",
+      "url": "https://jobright.ai/jobs/info/6b0ea482ee8438c63c014cd9",
+      "location": "San Jose, CA",
+      "datePosted": 1796101452,
       "source": "newgrad-jobs",
-      "season": "Summer 2027",
+      "season": null,
+      "isNew": false
+    },
+    {
+      "id": "newgrad-jobs:6b0e34024029c9324c3de320",
+      "company": "TikTok",
+      "title": "Software Engineer - Intern (CIS) - 2027 Start",
+      "url": "https://jobright.ai/jobs/info/6b0e34024029c9324c3de320",
+      "location": "San Jose, CA",
+      "datePosted": 1796101450,
+      "source": "newgrad-jobs",
+      "season": null,
       "isNew": false
     },
     {
@@ -99,9 +176,20 @@
       "title": "Data Engineer, Amazon Customer Service",
       "url": "https://jobright.ai/jobs/info/6b0e1276c5b0bc482624108d",
       "location": "Seattle, WA",
-      "datePosted": 1796099075,
+      "datePosted": 1796100734,
       "source": "newgrad-jobs",
       "season": null,
+      "isNew": false
+    },
+    {
+      "id": "newgrad-jobs:6ab920e53a2ec87116e28359",
+      "company": "Vertiv",
+      "title": "Software Engineering Test Intern (Summer 2027)",
+      "url": "https://jobright.ai/jobs/info/6ab920e53a2ec87116e28359",
+      "location": "Delaware, OH",
+      "datePosted": 1796100312,
+      "source": "newgrad-jobs",
+      "season": "Summer 2027",
       "isNew": false
     },
     {
@@ -160,15 +248,15 @@
       "isNew": false
     },
     {
-      "id": "newgrad-jobs:6ad655fe950ef68d51838aa1",
+      "id": "newgrad-jobs:6b0dc5c5621caf01dbd9e4f4",
       "company": "Garmin",
       "title": "Cyber Security Engineer Intern",
-      "url": "https://jobright.ai/jobs/info/6ad655fe950ef68d51838aa1",
+      "url": "https://jobright.ai/jobs/info/6b0dc5c5621caf01dbd9e4f4",
       "location": "Olathe, KS",
       "datePosted": 1796097474,
       "source": "newgrad-jobs",
       "season": null,
-      "isNew": false
+      "isNew": true
     },
     {
       "id": "newgrad-jobs:6b0e154bf91499900ee5c12c",
@@ -300,17 +388,6 @@
       "datePosted": 1796093071,
       "source": "newgrad-jobs",
       "season": "Spring 2027",
-      "isNew": false
-    },
-    {
-      "id": "newgrad-jobs:6b0ea482ee8438c63c014cd9",
-      "company": "TikTok",
-      "title": "Software Engineer - Graduate (CIS) - 2027 Start",
-      "url": "https://jobright.ai/jobs/info/6b0ea482ee8438c63c014cd9",
-      "location": "San Jose, CA",
-      "datePosted": 1796092930,
-      "source": "newgrad-jobs",
-      "season": null,
       "isNew": false
     },
     {
@@ -633,17 +710,6 @@
       "isNew": false
     },
     {
-      "id": "newgrad-jobs:6b0e34024029c9324c3de320",
-      "company": "TikTok",
-      "title": "Software Engineer - Intern (CIS) - 2027 Start",
-      "url": "https://jobright.ai/jobs/info/6b0e34024029c9324c3de320",
-      "location": "San Jose, CA",
-      "datePosted": 1796064130,
-      "source": "newgrad-jobs",
-      "season": null,
-      "isNew": false
-    },
-    {
       "id": "newgrad-jobs:6b0e32f79239b387cae18797",
       "company": "Solidigm",
       "title": "AI Software Engineer Intern",
@@ -732,17 +798,6 @@
       "isNew": false
     },
     {
-      "id": "newgrad-jobs:6ada916e950ef68d51858f50",
-      "company": "HDR",
-      "title": "Software Engineer",
-      "url": "https://jobright.ai/jobs/info/6ada916e950ef68d51858f50",
-      "location": "Omaha, NE; St. Louis, MO; Minneapolis, MN; Seattle, WA; Salt Lake City, UT",
-      "datePosted": 1796060506,
-      "source": "newgrad-jobs",
-      "season": null,
-      "isNew": false
-    },
-    {
       "id": "simplify:1c1d1053-6ffa-43f0-8fe4-21b66be6900b",
       "company": "Cisco",
       "title": "Data Engineer I Intern",
@@ -751,61 +806,6 @@
       "datePosted": 1796060224,
       "source": "aggregator",
       "season": "Summer",
-      "isNew": false
-    },
-    {
-      "id": "newgrad-jobs:6b0e2286ec821a4c6c714f47",
-      "company": "CreateMe",
-      "title": "Robotics Data Collector",
-      "url": "https://jobright.ai/jobs/info/6b0e2286ec821a4c6c714f47",
-      "location": "Newark, CA",
-      "datePosted": 1796059654,
-      "source": "newgrad-jobs",
-      "season": null,
-      "isNew": false
-    },
-    {
-      "id": "newgrad-jobs:6b0e1c47ec821a4c6c714d58",
-      "company": "Tektronix",
-      "title": "Software Engineering Intern (Summer 2027)",
-      "url": "https://jobright.ai/jobs/info/6b0e1c47ec821a4c6c714d58",
-      "location": "Beaverton, OR",
-      "datePosted": 1796058055,
-      "source": "newgrad-jobs",
-      "season": "Summer 2027",
-      "isNew": false
-    },
-    {
-      "id": "newgrad-jobs:6b0de0e9c5b0bc482623f896",
-      "company": "Space Dynamics Laboratory",
-      "title": "Embedded Software Engineer",
-      "url": "https://jobright.ai/jobs/info/6b0de0e9c5b0bc482623f896",
-      "location": "North Logan, UT",
-      "datePosted": 1796057429,
-      "source": "newgrad-jobs",
-      "season": null,
-      "isNew": false
-    },
-    {
-      "id": "newgrad-jobs:6b0dc87939539c788e6dbec7",
-      "company": "Blizzard Entertainment",
-      "title": "Blizzard 2027 Summer Internships - Site Reliability Engineering",
-      "url": "https://jobright.ai/jobs/info/6b0dc87939539c788e6dbec7",
-      "location": "Irvine, CA",
-      "datePosted": 1796057270,
-      "source": "newgrad-jobs",
-      "season": "Summer 2027",
-      "isNew": false
-    },
-    {
-      "id": "newgrad-jobs:6b0e1898f91499900ee5c355",
-      "company": "California Correctional Health Care Services",
-      "title": "Security Engineer",
-      "url": "https://jobright.ai/jobs/info/6b0e1898f91499900ee5c355",
-      "location": "Sacramento, CA",
-      "datePosted": 1796057112,
-      "source": "newgrad-jobs",
-      "season": null,
       "isNew": false
     },
     {
