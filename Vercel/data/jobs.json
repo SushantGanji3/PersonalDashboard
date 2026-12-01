@@ -1,10 +1,21 @@
 {
-  "generatedAt": "2026-12-01T09:20:17Z",
-  "totalOpen": 1504,
+  "generatedAt": "2026-12-01T09:30:19Z",
+  "totalOpen": 1505,
   "totalNewgrad": 263,
-  "totalOther": 1241,
+  "totalOther": 1242,
   "source": "job-alerts (SimplifyJobs / vanshb03) + newgrad-jobs.com",
   "items": [
+    {
+      "id": "simplify:41ef9a42-381a-4d02-b729-22922056319c",
+      "company": "TikTok",
+      "title": "New Grad 2027: Software Engineer, CIS",
+      "url": "https://go.vansh.nyc/1Nq",
+      "location": "San Jose, CA",
+      "datePosted": 1796116571,
+      "source": "aggregator",
+      "season": null,
+      "isNew": true
+    },
     {
       "id": "simplify:910d8bfd-571a-406b-bcf6-45d86c7191e5",
       "company": "Robinhood",
@@ -14,7 +25,7 @@
       "datePosted": 1796112488,
       "source": "aggregator",
       "season": "Summer",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "simplify:8822c8c6-f61f-4478-974a-ecb7282600a0",
@@ -1312,17 +1323,6 @@
       "datePosted": 1795128875,
       "source": "aggregator",
       "season": "Summer",
-      "isNew": false
-    },
-    {
-      "id": "simplify:eb0da105-f983-42b1-85f4-2723187d0458",
-      "company": "SpaceX",
-      "title": "Backend Software Engineer, GNC",
-      "url": "https://go.vansh.nyc/1D4",
-      "location": "Redmond, WA",
-      "datePosted": 1795121320,
-      "source": "aggregator",
-      "season": null,
       "isNew": false
     }
   ]
