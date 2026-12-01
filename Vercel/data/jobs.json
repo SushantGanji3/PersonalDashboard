@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-01T16:00:24Z",
-  "totalOpen": 1479,
+  "generatedAt": "2026-12-01T16:10:24Z",
+  "totalOpen": 1480,
   "totalNewgrad": 248,
-  "totalOther": 1231,
+  "totalOther": 1232,
   "source": "job-alerts (SimplifyJobs / vanshb03) + newgrad-jobs.com",
   "items": [
     {
@@ -80,7 +80,7 @@
       "datePosted": 1796109083,
       "source": "newgrad-jobs",
       "season": null,
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "newgrad-jobs:6b0ee0069494bbeafd9ae155",
@@ -91,7 +91,7 @@
       "datePosted": 1796108166,
       "source": "newgrad-jobs",
       "season": null,
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "newgrad-jobs:6b0edeac8da39f9dd1b93a07",
@@ -102,7 +102,7 @@
       "datePosted": 1796107820,
       "source": "newgrad-jobs",
       "season": null,
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "newgrad-jobs:6b0edcc27e6652edfa94c50e",
@@ -135,7 +135,7 @@
       "datePosted": 1796106413,
       "source": "newgrad-jobs",
       "season": null,
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "newgrad-jobs:6b0ed7b0b92357529f91e500",
@@ -631,6 +631,17 @@
       "source": "newgrad-jobs",
       "season": null,
       "isNew": false
+    },
+    {
+      "id": "simplify:58fe9b04-84ea-4175-980a-3375ca67c454",
+      "company": "Morgan Stanley",
+      "title": "Frontend Software Engineer",
+      "url": "https://ms.wd5.myworkdayjobs.com/private/job/New-York-New-York-United-States-of-America/Consultant-Conversion---P2--Software-Eng-II---Job-Level---Associate_PT-JR047262",
+      "location": "NYC",
+      "datePosted": 1796083200,
+      "source": "aggregator",
+      "season": null,
+      "isNew": true
     },
     {
       "id": "simplify:e7051786-cf6c-4d11-8d89-9ede435263e4",
@@ -1312,17 +1323,6 @@
       "datePosted": 1795132800,
       "source": "aggregator",
       "season": "Summer",
-      "isNew": false
-    },
-    {
-      "id": "simplify:1d7c2362-8833-4c90-9f1d-acd69b406cf7",
-      "company": "Meta AI",
-      "title": "Research Scientist Intern - AI Agents for Autonomous Laboratories",
-      "url": "https://www.metacareers.com/jobs/29481973694788756",
-      "location": "Redmond, WA",
-      "datePosted": 1795132221,
-      "source": "aggregator",
-      "season": null,
       "isNew": false
     }
   ]
