@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-01T04:20:16Z",
-  "totalOpen": 1513,
-  "totalNewgrad": 262,
+  "generatedAt": "2026-12-01T04:30:20Z",
+  "totalOpen": 1511,
+  "totalNewgrad": 260,
   "totalOther": 1251,
   "source": "job-alerts (SimplifyJobs / vanshb03) + newgrad-jobs.com",
   "items": [
@@ -59,6 +59,28 @@
       "source": "aggregator",
       "season": null,
       "isNew": false
+    },
+    {
+      "id": "newgrad-jobs:6b0e3bbefdad843b97fdc4ac",
+      "company": "BAE Systems",
+      "title": "Programmer Anst I",
+      "url": "https://jobright.ai/jobs/info/6b0e3bbefdad843b97fdc4ac",
+      "location": "Endicott, NY; Maple Grove, MN; Minnesota, United States",
+      "datePosted": 1796066110,
+      "source": "newgrad-jobs",
+      "season": null,
+      "isNew": true
+    },
+    {
+      "id": "newgrad-jobs:6b0e3b9d7e6652edfa949c39",
+      "company": "BAE Systems",
+      "title": "Web Developer",
+      "url": "https://jobright.ai/jobs/info/6b0e3b9d7e6652edfa949c39",
+      "location": "Maple Grove, MN; Endicott, NY",
+      "datePosted": 1796066077,
+      "source": "newgrad-jobs",
+      "season": null,
+      "isNew": true
     },
     {
       "id": "newgrad-jobs:6b0e34024029c9324c3de320",
@@ -171,34 +193,12 @@
       "isNew": false
     },
     {
-      "id": "newgrad-jobs:6b0e22d9c5b0bc482624185e",
-      "company": "BAE Systems",
-      "title": "Programmer Anst I",
-      "url": "https://jobright.ai/jobs/info/6b0e22d9c5b0bc482624185e",
-      "location": "Maple Grove, MN; Endicott, NY",
-      "datePosted": 1796059737,
-      "source": "newgrad-jobs",
-      "season": null,
-      "isNew": false
-    },
-    {
       "id": "newgrad-jobs:6b0e2286ec821a4c6c714f47",
       "company": "CreateMe",
       "title": "Robotics Data Collector",
       "url": "https://jobright.ai/jobs/info/6b0e2286ec821a4c6c714f47",
       "location": "Newark, CA",
       "datePosted": 1796059654,
-      "source": "newgrad-jobs",
-      "season": null,
-      "isNew": false
-    },
-    {
-      "id": "newgrad-jobs:6b0e1f603b4fc075c775ce92",
-      "company": "Philo Homes",
-      "title": "Machine Learning Intern\uff08English-Mandarin\uff09",
-      "url": "https://jobright.ai/jobs/info/6b0e1f603b4fc075c775ce92",
-      "location": "United States",
-      "datePosted": 1796058848,
       "source": "newgrad-jobs",
       "season": null,
       "isNew": false
