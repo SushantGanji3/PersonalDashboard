@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-01T16:40:21Z",
-  "totalOpen": 1481,
-  "totalNewgrad": 249,
+  "generatedAt": "2026-12-01T16:50:16Z",
+  "totalOpen": 1482,
+  "totalNewgrad": 250,
   "totalOther": 1232,
   "source": "job-alerts (SimplifyJobs / vanshb03) + newgrad-jobs.com",
   "items": [
@@ -61,6 +61,28 @@
       "isNew": false
     },
     {
+      "id": "newgrad-jobs:6b0eee548da39f9dd1b942e8",
+      "company": "Propopia",
+      "title": "AI Engineer Intern",
+      "url": "https://jobright.ai/jobs/info/6b0eee548da39f9dd1b942e8",
+      "location": "United States",
+      "datePosted": 1796111828,
+      "source": "newgrad-jobs",
+      "season": null,
+      "isNew": true
+    },
+    {
+      "id": "newgrad-jobs:6afb77cc06c0aac84dd96042",
+      "company": "Toyota Research Institute",
+      "title": "Robotics Intern, World Models, Multimodal Sensing",
+      "url": "https://jobright.ai/jobs/info/6afb77cc06c0aac84dd96042",
+      "location": "Cambridge, MA",
+      "datePosted": 1796110420,
+      "source": "newgrad-jobs",
+      "season": null,
+      "isNew": true
+    },
+    {
       "id": "newgrad-jobs:6b0ee5e1b92357529f91ea89",
       "company": "CACI International Inc",
       "title": "Junior Systems Engineer",
@@ -80,6 +102,28 @@
       "datePosted": 1796109498,
       "source": "aggregator",
       "season": null,
+      "isNew": false
+    },
+    {
+      "id": "newgrad-jobs:6af1ed4362fb9f5fcd891d58",
+      "company": "CesiumAstro",
+      "title": "Summer 2027 - Embedded Software Engineering Internship",
+      "url": "https://jobright.ai/jobs/info/6af1ed4362fb9f5fcd891d58",
+      "location": "Melbourne, FL",
+      "datePosted": 1796108503,
+      "source": "newgrad-jobs",
+      "season": "Summer 2027",
+      "isNew": true
+    },
+    {
+      "id": "newgrad-jobs:6ad64e37e4b94611ab83d261",
+      "company": "Inversion",
+      "title": "Vehicle Software Engineer - Summer Internship 2027",
+      "url": "https://jobright.ai/jobs/info/6ad64e37e4b94611ab83d261",
+      "location": "Los Angeles, CA",
+      "datePosted": 1796108362,
+      "source": "newgrad-jobs",
+      "season": "Summer",
       "isNew": false
     },
     {
@@ -182,6 +226,17 @@
       "isNew": false
     },
     {
+      "id": "newgrad-jobs:6a07b5bd939a5f01db952f55",
+      "company": "Neuralink",
+      "title": "Software Engineer Intern, Infrastructure",
+      "url": "https://jobright.ai/jobs/info/6a07b5bd939a5f01db952f55",
+      "location": "Fremont, CA",
+      "datePosted": 1796104725,
+      "source": "newgrad-jobs",
+      "season": null,
+      "isNew": false
+    },
+    {
       "id": "newgrad-jobs:6b0ed26eee8438c63c015d65",
       "company": "Bandwidth Inc.",
       "title": "Data Platform Engineer Intern - Summer 2027",
@@ -268,6 +323,17 @@
       "source": "newgrad-jobs",
       "season": null,
       "isNew": false
+    },
+    {
+      "id": "newgrad-jobs:6ab14d88f9692ca98b0489cf",
+      "company": "Neuralink",
+      "title": "Software Engineer Intern, Internal Apps",
+      "url": "https://jobright.ai/jobs/info/6ab14d88f9692ca98b0489cf",
+      "location": "Austin, TX; San Francisco, CA",
+      "datePosted": 1796101356,
+      "source": "newgrad-jobs",
+      "season": null,
+      "isNew": true
     },
     {
       "id": "newgrad-jobs:6b0e1276c5b0bc482624108d",
@@ -369,10 +435,10 @@
       "isNew": false
     },
     {
-      "id": "newgrad-jobs:6ad655fe950ef68d51838aa1",
+      "id": "newgrad-jobs:6ae8d00ba2a252e219429a9e",
       "company": "Garmin",
       "title": "Cyber Security Engineer Intern",
-      "url": "https://jobright.ai/jobs/info/6ad655fe950ef68d51838aa1",
+      "url": "https://jobright.ai/jobs/info/6ae8d00ba2a252e219429a9e",
       "location": "Olathe, KS",
       "datePosted": 1796097474,
       "source": "newgrad-jobs",
@@ -499,6 +565,17 @@
       "source": "aggregator",
       "season": null,
       "isNew": false
+    },
+    {
+      "id": "newgrad-jobs:6acd0d11002e496d4bef03f5",
+      "company": "Databricks",
+      "title": "Software Engineering Intern (2027)",
+      "url": "https://jobright.ai/jobs/info/6acd0d11002e496d4bef03f5",
+      "location": "Bellevue, WA; Mountain View, CA; San Francisco, CA; Vancouver, BC",
+      "datePosted": 1796093656,
+      "source": "newgrad-jobs",
+      "season": null,
+      "isNew": true
     },
     {
       "id": "newgrad-jobs:6a7f7b9d19ce4e6e9d93854b",
@@ -716,83 +793,6 @@
       "url": "https://jobright.ai/jobs/info/6b0e6164bfbd3c7230fb1f5e",
       "location": "United States",
       "datePosted": 1796075748,
-      "source": "newgrad-jobs",
-      "season": null,
-      "isNew": false
-    },
-    {
-      "id": "newgrad-jobs:6aa9309ceff87f571fc9881d",
-      "company": "VT Group (VTG)",
-      "title": "Web Developer",
-      "url": "https://jobright.ai/jobs/info/6aa9309ceff87f571fc9881d",
-      "location": "Chantilly, VA",
-      "datePosted": 1796074540,
-      "source": "newgrad-jobs",
-      "season": null,
-      "isNew": false
-    },
-    {
-      "id": "newgrad-jobs:6b0dfaedc5b0bc48262406f4",
-      "company": "SpaceX",
-      "title": "Infrastructure Engineer (Starlink)",
-      "url": "https://jobright.ai/jobs/info/6b0dfaedc5b0bc48262406f4",
-      "location": "Redmond, WA",
-      "datePosted": 1796073774,
-      "source": "newgrad-jobs",
-      "season": null,
-      "isNew": false
-    },
-    {
-      "id": "newgrad-jobs:6b0e1bcf0b5cbee9a01ecfc8",
-      "company": "Uber Freight",
-      "title": "Software Engineer Intern - Summer 2027",
-      "url": "https://jobright.ai/jobs/info/6b0e1bcf0b5cbee9a01ecfc8",
-      "location": "Chicago, IL; San Francisco, CA",
-      "datePosted": 1796073757,
-      "source": "newgrad-jobs",
-      "season": "Summer 2027",
-      "isNew": false
-    },
-    {
-      "id": "newgrad-jobs:6b0dff122899ca384738c511",
-      "company": "Keysight Technologies",
-      "title": "Applied AI Intern \u2013 RAG & Agents",
-      "url": "https://jobright.ai/jobs/info/6b0dff122899ca384738c511",
-      "location": "Santa Rosa, CA",
-      "datePosted": 1796072818,
-      "source": "newgrad-jobs",
-      "season": null,
-      "isNew": false
-    },
-    {
-      "id": "newgrad-jobs:6aff5a79c1c02a9acd80b1e8",
-      "company": "Idaho National Laboratory",
-      "title": "Software Engineering Intern - Summer 2027 \u2014 Java/API Development for Neutronics Code",
-      "url": "https://jobright.ai/jobs/info/6aff5a79c1c02a9acd80b1e8",
-      "location": "Idaho Falls, ID",
-      "datePosted": 1796072777,
-      "source": "newgrad-jobs",
-      "season": "Summer 2027",
-      "isNew": false
-    },
-    {
-      "id": "newgrad-jobs:6b0e54ca8da39f9dd1b914c2",
-      "company": "Leidos",
-      "title": "Website & Multimedia Content Developer",
-      "url": "https://jobright.ai/jobs/info/6b0e54ca8da39f9dd1b914c2",
-      "location": "Chesapeake, VA",
-      "datePosted": 1796072522,
-      "source": "newgrad-jobs",
-      "season": null,
-      "isNew": false
-    },
-    {
-      "id": "newgrad-jobs:6b0e54bc7e6652edfa94a084",
-      "company": "Leidos",
-      "title": "Jr Systems Engineer",
-      "url": "https://jobright.ai/jobs/info/6b0e54bc7e6652edfa94a084",
-      "location": "Newport News, VA",
-      "datePosted": 1796072508,
       "source": "newgrad-jobs",
       "season": null,
       "isNew": false
