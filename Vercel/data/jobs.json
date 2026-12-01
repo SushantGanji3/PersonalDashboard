@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-01T06:40:16Z",
-  "totalOpen": 1500,
-  "totalNewgrad": 260,
+  "generatedAt": "2026-12-01T06:50:17Z",
+  "totalOpen": 1501,
+  "totalNewgrad": 261,
   "totalOther": 1240,
   "source": "job-alerts (SimplifyJobs / vanshb03) + newgrad-jobs.com",
   "items": [
@@ -59,6 +59,28 @@
       "source": "aggregator",
       "season": null,
       "isNew": false
+    },
+    {
+      "id": "newgrad-jobs:6b0e6164bfbd3c7230fb1f5e",
+      "company": "Peraton",
+      "title": "Mission Systems Software & Edge Computing Intern - Norman, OK",
+      "url": "https://jobright.ai/jobs/info/6b0e6164bfbd3c7230fb1f5e",
+      "location": "United States",
+      "datePosted": 1796075748,
+      "source": "newgrad-jobs",
+      "season": null,
+      "isNew": true
+    },
+    {
+      "id": "newgrad-jobs:6aa9309ceff87f571fc9881d",
+      "company": "VT Group (VTG)",
+      "title": "Web Developer",
+      "url": "https://jobright.ai/jobs/info/6aa9309ceff87f571fc9881d",
+      "location": "Chantilly, VA",
+      "datePosted": 1796074540,
+      "source": "newgrad-jobs",
+      "season": null,
+      "isNew": true
     },
     {
       "id": "newgrad-jobs:6b0e1bcf0b5cbee9a01ecfc8",
@@ -171,6 +193,17 @@
       "isNew": false
     },
     {
+      "id": "newgrad-jobs:6b07d4120bb3d71a62318fd5",
+      "company": "Certa.ai",
+      "title": "Frontend Engineer - Internship",
+      "url": "https://jobright.ai/jobs/info/6b07d4120bb3d71a62318fd5",
+      "location": "United States; Canada; United Kingdom; Australia; Ireland; New Zealand; Hong Kong; Singapore; United Arab Emirates; India",
+      "datePosted": 1796062277,
+      "source": "newgrad-jobs",
+      "season": null,
+      "isNew": true
+    },
+    {
       "id": "newgrad-jobs:6b0e2cb3ec821a4c6c7150b3",
       "company": "B4Corp",
       "title": "812329 Systems Engineer $300,000.00",
@@ -215,10 +248,10 @@
       "isNew": false
     },
     {
-      "id": "newgrad-jobs:6ada9fd73a69033df225aef7",
+      "id": "newgrad-jobs:6ada916e950ef68d51858f50",
       "company": "HDR",
       "title": "Software Engineer",
-      "url": "https://jobright.ai/jobs/info/6ada9fd73a69033df225aef7",
+      "url": "https://jobright.ai/jobs/info/6ada916e950ef68d51858f50",
       "location": "Omaha, NE; St. Louis, MO; Minneapolis, MN; Seattle, WA; Salt Lake City, UT",
       "datePosted": 1796060506,
       "source": "newgrad-jobs",
@@ -716,39 +749,6 @@
       "url": "https://jobright.ai/jobs/info/6b0df796f91499900ee5b39b",
       "location": "Des Moines, IA",
       "datePosted": 1796048662,
-      "source": "newgrad-jobs",
-      "season": null,
-      "isNew": false
-    },
-    {
-      "id": "newgrad-jobs:6afa51dd48f3528e5a730df3",
-      "company": "Sun West Mortgage Company, Inc.",
-      "title": "Software Engineer",
-      "url": "https://jobright.ai/jobs/info/6afa51dd48f3528e5a730df3",
-      "location": "United States",
-      "datePosted": 1796048487,
-      "source": "newgrad-jobs",
-      "season": null,
-      "isNew": false
-    },
-    {
-      "id": "newgrad-jobs:6b0dbe114ecd54c2a7eca624",
-      "company": "Stand",
-      "title": "Applied Science Software Engineering Intern, Summer 2027",
-      "url": "https://jobright.ai/jobs/info/6b0dbe114ecd54c2a7eca624",
-      "location": "San Francisco, CA",
-      "datePosted": 1796048075,
-      "source": "newgrad-jobs",
-      "season": "Summer 2027",
-      "isNew": false
-    },
-    {
-      "id": "newgrad-jobs:6b0df4a6f91499900ee5b1e7",
-      "company": "Akina, Inc",
-      "title": "Software Engineer 0, 1, or 2 / System Engineer 1 or 2 - (Python, Kubernetes, Docker)",
-      "url": "https://jobright.ai/jobs/info/6b0df4a6f91499900ee5b1e7",
-      "location": "Annapolis Junction, MD",
-      "datePosted": 1796047910,
       "source": "newgrad-jobs",
       "season": null,
       "isNew": false
@@ -1323,7 +1323,7 @@
       "datePosted": 1795121320,
       "source": "aggregator",
       "season": null,
-      "isNew": true
+      "isNew": false
     }
   ]
 }
