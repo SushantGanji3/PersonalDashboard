@@ -1,10 +1,21 @@
 {
-  "generatedAt": "2026-12-01T07:30:18Z",
-  "totalOpen": 1504,
+  "generatedAt": "2026-12-01T07:40:15Z",
+  "totalOpen": 1505,
   "totalNewgrad": 265,
-  "totalOther": 1239,
+  "totalOther": 1240,
   "source": "job-alerts (SimplifyJobs / vanshb03) + newgrad-jobs.com",
   "items": [
+    {
+      "id": "simplify:8822c8c6-f61f-4478-974a-ecb7282600a0",
+      "company": "TikTok",
+      "title": "Software Engineer Intern - CIS",
+      "url": "https://jobs.bytedance.com/en/position/7713877957139810613/detail",
+      "location": "San Jose, CA",
+      "datePosted": 1796109498,
+      "source": "aggregator",
+      "season": null,
+      "isNew": true
+    },
     {
       "id": "simplify:6edf7c31-0afc-4a7f-917a-1207d7e68fe9",
       "company": "TikTok",
@@ -69,7 +80,7 @@
       "datePosted": 1796078137,
       "source": "newgrad-jobs",
       "season": null,
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "newgrad-jobs:6b0e64c500902d857e8b017c",
@@ -80,7 +91,7 @@
       "datePosted": 1796076613,
       "source": "newgrad-jobs",
       "season": null,
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "newgrad-jobs:6b0e63f1fdad843b97fdcd42",
@@ -91,7 +102,7 @@
       "datePosted": 1796076401,
       "source": "newgrad-jobs",
       "season": null,
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "newgrad-jobs:6b0e6164bfbd3c7230fb1f5e",
@@ -113,7 +124,7 @@
       "datePosted": 1796075130,
       "source": "newgrad-jobs",
       "season": null,
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "newgrad-jobs:6aa9309ceff87f571fc9881d",
@@ -1310,17 +1321,6 @@
       "url": "https://go.vansh.nyc/1D5",
       "location": "Redmond, WA",
       "datePosted": 1795121320,
-      "source": "aggregator",
-      "season": null,
-      "isNew": false
-    },
-    {
-      "id": "simplify:012cbd61-9586-48d1-ad35-dbd516313c1b",
-      "company": "Lockheed Martin",
-      "title": "Embedded Software Engineer",
-      "url": "https://go.vansh.nyc/1CH",
-      "location": "Littleton, CO",
-      "datePosted": 1795061910,
       "source": "aggregator",
       "season": null,
       "isNew": false
