@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-01T10:20:17Z",
+  "generatedAt": "2026-12-01T10:30:19Z",
   "totalOpen": 1500,
   "totalNewgrad": 258,
   "totalOther": 1242,
@@ -59,6 +59,17 @@
       "source": "aggregator",
       "season": null,
       "isNew": false
+    },
+    {
+      "id": "newgrad-jobs:6b0e955f9494bbeafd9ac71e",
+      "company": "Leonardo DRS",
+      "title": "Embedded Software Engineer Intern",
+      "url": "https://jobright.ai/jobs/info/6b0e955f9494bbeafd9ac71e",
+      "location": "Bridgeton, MO",
+      "datePosted": 1796089055,
+      "source": "newgrad-jobs",
+      "season": null,
+      "isNew": true
     },
     {
       "id": "newgrad-jobs:6b0e804db92357529f91cc3c",
@@ -155,17 +166,6 @@
       "url": "https://jobright.ai/jobs/info/6b0e6164bfbd3c7230fb1f5e",
       "location": "United States",
       "datePosted": 1796075748,
-      "source": "newgrad-jobs",
-      "season": null,
-      "isNew": false
-    },
-    {
-      "id": "newgrad-jobs:6b0e36d8fdad843b97fdc1ee",
-      "company": "Oracle",
-      "title": "Software Developer \u2013 Oracle Health CCL / SQL",
-      "url": "https://jobright.ai/jobs/info/6b0e36d8fdad843b97fdc1ee",
-      "location": "United States",
-      "datePosted": 1796075130,
       "source": "newgrad-jobs",
       "season": null,
       "isNew": false
