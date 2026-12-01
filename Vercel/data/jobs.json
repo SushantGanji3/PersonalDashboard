@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-01T00:10:18Z",
+  "generatedAt": "2026-12-01T00:20:16Z",
   "totalOpen": 1502,
   "totalNewgrad": 248,
   "totalOther": 1254,
@@ -47,7 +47,7 @@
       "datePosted": 1796062631,
       "source": "aggregator",
       "season": null,
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "simplify:b859cb5c-c129-4a1c-a146-d93615b28d5e",
@@ -72,6 +72,28 @@
       "isNew": false
     },
     {
+      "id": "newgrad-jobs:6a7f67b119ce4e6e9d9379a1",
+      "company": "Notion",
+      "title": "Software Engineer Intern (Summer 2027)",
+      "url": "https://jobright.ai/jobs/info/6a7f67b119ce4e6e9d9379a1",
+      "location": "San Francisco, CA; New York, NY",
+      "datePosted": 1796052359,
+      "source": "newgrad-jobs",
+      "season": "Summer 2027",
+      "isNew": false
+    },
+    {
+      "id": "newgrad-jobs:6b0deb57f91499900ee5ad82",
+      "company": "Thornton Tomasetti",
+      "title": "AI & Computer Vision Intern",
+      "url": "https://jobright.ai/jobs/info/6b0deb57f91499900ee5ad82",
+      "location": "New York, NY",
+      "datePosted": 1796052194,
+      "source": "newgrad-jobs",
+      "season": null,
+      "isNew": true
+    },
+    {
       "id": "newgrad-jobs:6b00b20e0f536e0ba72765e0",
       "company": "AAA Northeast",
       "title": "Google Dialogflow Developer I (61088)",
@@ -80,6 +102,28 @@
       "datePosted": 1796051472,
       "source": "newgrad-jobs",
       "season": null,
+      "isNew": false
+    },
+    {
+      "id": "newgrad-jobs:6b0df4b4c5b0bc482624035f",
+      "company": "Jonas Software",
+      "title": "Software Engineer - Intern",
+      "url": "https://jobright.ai/jobs/info/6b0df4b4c5b0bc482624035f",
+      "location": "United States",
+      "datePosted": 1796051451,
+      "source": "newgrad-jobs",
+      "season": null,
+      "isNew": true
+    },
+    {
+      "id": "newgrad-jobs:6b0e0263f91499900ee5baa1",
+      "company": "Gusto",
+      "title": "Software Engineer Internship (Summer 2027)",
+      "url": "https://jobright.ai/jobs/info/6b0e0263f91499900ee5baa1",
+      "location": "New York, NY; San Francisco, CA",
+      "datePosted": 1796051427,
+      "source": "newgrad-jobs",
+      "season": "Summer 2027",
       "isNew": true
     },
     {
@@ -89,6 +133,17 @@
       "url": "https://jobright.ai/jobs/info/6afb8451c5917ce34b5dba4d",
       "location": "Poway, CA",
       "datePosted": 1796050990,
+      "source": "newgrad-jobs",
+      "season": null,
+      "isNew": false
+    },
+    {
+      "id": "newgrad-jobs:6b0dff122899ca384738c511",
+      "company": "Keysight Technologies",
+      "title": "Applied AI Intern \u2013 RAG & Agents",
+      "url": "https://jobright.ai/jobs/info/6b0dff122899ca384738c511",
+      "location": "Santa Rosa, CA",
+      "datePosted": 1796050578,
       "source": "newgrad-jobs",
       "season": null,
       "isNew": true
@@ -102,7 +157,7 @@
       "datePosted": 1796050459,
       "source": "newgrad-jobs",
       "season": null,
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "newgrad-jobs:6b0ddf53f91499900ee5a55b",
@@ -144,6 +199,17 @@
       "url": "https://jobright.ai/jobs/info/6b0df9e12899ca384738c0f4",
       "location": "Lexington Park, MD",
       "datePosted": 1796049249,
+      "source": "newgrad-jobs",
+      "season": null,
+      "isNew": false
+    },
+    {
+      "id": "newgrad-jobs:6b0db9f3c5b0bc482623dfa8",
+      "company": "Garmin",
+      "title": "Embedded Software Engineer Intern (Audio Products)",
+      "url": "https://jobright.ai/jobs/info/6b0db9f3c5b0bc482623dfa8",
+      "location": "Portland, OR",
+      "datePosted": 1796049127,
       "source": "newgrad-jobs",
       "season": null,
       "isNew": false
@@ -413,17 +479,6 @@
       "isNew": false
     },
     {
-      "id": "newgrad-jobs:6a7f67b119ce4e6e9d9379a1",
-      "company": "Notion",
-      "title": "Software Engineer Intern (Summer 2027)",
-      "url": "https://jobright.ai/jobs/info/6a7f67b119ce4e6e9d9379a1",
-      "location": "San Francisco, CA; New York, NY",
-      "datePosted": 1796040922,
-      "source": "newgrad-jobs",
-      "season": "Summer 2027",
-      "isNew": false
-    },
-    {
       "id": "newgrad-jobs:6a9a2881551435518ebf3188",
       "company": "Amazon",
       "title": "Software Development Engineer Intern/Co-Op, ROBOTICS -  2027",
@@ -488,6 +543,61 @@
       "source": "newgrad-jobs",
       "season": null,
       "isNew": false
+    },
+    {
+      "id": "newgrad-jobs:6a585d799838a11e5d837aa2",
+      "company": "Welo Data",
+      "title": "Project Perseus | Speech & Voice AI Analyst - Portuguese (Portugal) Speakers",
+      "url": "https://jobright.ai/jobs/info/6a585d799838a11e5d837aa2",
+      "location": "Sunnyvale, CA; San Francisco, CA; Seattle, WA; Redmond, WA; Burlingame, CA; New York, NY; Los Angeles, CA; Washington, DC; Boston, MA; Austin, TX; Illinois, United States; San Francisco Bay Area, United States",
+      "datePosted": 1796040456,
+      "source": "newgrad-jobs",
+      "season": null,
+      "isNew": true
+    },
+    {
+      "id": "newgrad-jobs:6a577700efb06a45240da825",
+      "company": "Welo Data",
+      "title": "Project Perseus | Speech & Voice AI Analyst - Italian Speakers",
+      "url": "https://jobright.ai/jobs/info/6a577700efb06a45240da825",
+      "location": "Sunnyvale, CA; San Francisco, CA; Seattle, WA; Redmond, WA; Burlingame, CA; New York, NY; Los Angeles, CA; Washington, DC; Boston, MA; San Francisco Bay Area, United States",
+      "datePosted": 1796040456,
+      "source": "newgrad-jobs",
+      "season": null,
+      "isNew": true
+    },
+    {
+      "id": "newgrad-jobs:6a44e68a824ecd73beef1a4e",
+      "company": "Welo Data",
+      "title": "Project Perseus | Speech & Voice AI Analyst - Finnish Speakers",
+      "url": "https://jobright.ai/jobs/info/6a44e68a824ecd73beef1a4e",
+      "location": "Sunnyvale, CA; San Francisco, CA; Seattle, WA; Redmond, WA; Burlingame, CA; New York, NY; Los Angeles, CA; Washington, DC; Boston, MA; Austin, TX; Chicago, IL",
+      "datePosted": 1796040456,
+      "source": "newgrad-jobs",
+      "season": null,
+      "isNew": false
+    },
+    {
+      "id": "newgrad-jobs:6ad9c77d5ded0e353ea6a738",
+      "company": "Welo Data",
+      "title": "Project Perseus | Speech & Voice AI Analyst - Arabic Speakers",
+      "url": "https://jobright.ai/jobs/info/6ad9c77d5ded0e353ea6a738",
+      "location": "Sunnyvale, CA; San Francisco, CA; Seattle, WA; Redmond, WA; Burlingame, CA; New York, NY; Washington, DC; Los Angeles, CA; Boston, MA",
+      "datePosted": 1796040456,
+      "source": "newgrad-jobs",
+      "season": null,
+      "isNew": true
+    },
+    {
+      "id": "newgrad-jobs:6a473469971cd25b06f9164f",
+      "company": "Welo Data",
+      "title": "Project Perseus | Speech & Voice AI Analyst - Danish Speakers",
+      "url": "https://jobright.ai/jobs/info/6a473469971cd25b06f9164f",
+      "location": "Sunnyvale, CA; San Francisco, CA; Seattle, WA; Redmond, WA; Burlingame, CA; New York, NY; Los Angeles, CA; Washington, DC; Boston, MA; Chicago, IL; Austin, TX",
+      "datePosted": 1796040455,
+      "source": "newgrad-jobs",
+      "season": null,
+      "isNew": true
     },
     {
       "id": "newgrad-jobs:6ad9076267bec1d0d9c82370",
@@ -622,116 +732,6 @@
       "isNew": false
     },
     {
-      "id": "newgrad-jobs:6b0dcf7d621caf01dbd9ea4f",
-      "company": "Yazaki North America",
-      "title": "Intern, Software Engineer, EI Software",
-      "url": "https://jobright.ai/jobs/info/6b0dcf7d621caf01dbd9ea4f",
-      "location": "Canton, MI",
-      "datePosted": 1796038397,
-      "source": "newgrad-jobs",
-      "season": null,
-      "isNew": false
-    },
-    {
-      "id": "newgrad-jobs:6b0dcf40621caf01dbd9ea0d",
-      "company": "Intuitive",
-      "title": "AI/ML Engineer Intern",
-      "url": "https://jobright.ai/jobs/info/6b0dcf40621caf01dbd9ea0d",
-      "location": "Sunnyvale, CA",
-      "datePosted": 1796038336,
-      "source": "newgrad-jobs",
-      "season": null,
-      "isNew": false
-    },
-    {
-      "id": "newgrad-jobs:6a50cba15165966a1161bc63",
-      "company": "Crossway",
-      "title": "Software Developer",
-      "url": "https://jobright.ai/jobs/info/6a50cba15165966a1161bc63",
-      "location": "Wheaton, IL",
-      "datePosted": 1796037808,
-      "source": "newgrad-jobs",
-      "season": null,
-      "isNew": false
-    },
-    {
-      "id": "newgrad-jobs:6b0dc4aa4ecd54c2a7ecaa16",
-      "company": "Wyetech, LLC",
-      "title": "SWE 0-Software Engineer",
-      "url": "https://jobright.ai/jobs/info/6b0dc4aa4ecd54c2a7ecaa16",
-      "location": "Annapolis Junction, MD",
-      "datePosted": 1796035626,
-      "source": "newgrad-jobs",
-      "season": null,
-      "isNew": false
-    },
-    {
-      "id": "newgrad-jobs:6a6c562357120971bf3ab658",
-      "company": "TikTok USDS Joint Venture",
-      "title": "Software Engineer, Data Foundation \u2013 USDS",
-      "url": "https://jobright.ai/jobs/info/6a6c562357120971bf3ab658",
-      "location": "San Jose, CA",
-      "datePosted": 1796035124,
-      "source": "newgrad-jobs",
-      "season": null,
-      "isNew": false
-    },
-    {
-      "id": "newgrad-jobs:6b0d8a3139539c788e6d9a81",
-      "company": "Serco",
-      "title": "Software Engineer- Orlando, FL",
-      "url": "https://jobright.ai/jobs/info/6b0d8a3139539c788e6d9a81",
-      "location": "Orlando, FL",
-      "datePosted": 1796034753,
-      "source": "newgrad-jobs",
-      "season": null,
-      "isNew": false
-    },
-    {
-      "id": "newgrad-jobs:6b0dbe2739539c788e6db8bf",
-      "company": "Coco",
-      "title": "ML Engineer Internship",
-      "url": "https://jobright.ai/jobs/info/6b0dbe2739539c788e6db8bf",
-      "location": "Los Angeles, CA",
-      "datePosted": 1796033959,
-      "source": "newgrad-jobs",
-      "season": null,
-      "isNew": false
-    },
-    {
-      "id": "newgrad-jobs:6b0dbc0b621caf01dbd9debc",
-      "company": "Anduril",
-      "title": "2027 Business Systems Engineer Intern - AES",
-      "url": "https://jobright.ai/jobs/info/6b0dbc0b621caf01dbd9debc",
-      "location": "Costa Mesa, CA",
-      "datePosted": 1796033419,
-      "source": "newgrad-jobs",
-      "season": null,
-      "isNew": false
-    },
-    {
-      "id": "newgrad-jobs:6b0db9f3c5b0bc482623dfa8",
-      "company": "Garmin",
-      "title": "Embedded Software Engineer Intern (Audio Products)",
-      "url": "https://jobright.ai/jobs/info/6b0db9f3c5b0bc482623dfa8",
-      "location": "Portland, OR",
-      "datePosted": 1796032883,
-      "source": "newgrad-jobs",
-      "season": null,
-      "isNew": false
-    },
-    {
-      "id": "newgrad-jobs:6afc85983786d28f21459c37",
-      "company": "John Deere",
-      "title": "Software Engineer Job Details | John Deere",
-      "url": "https://jobright.ai/jobs/info/6afc85983786d28f21459c37",
-      "location": "Moline, IL",
-      "datePosted": 1796032072,
-      "source": "newgrad-jobs",
-      "season": null,
-      "isNew": false
-    },
-    {
       "id": "simplify:df49dd9f-acb2-4bb4-9e85-d547b3605d9e",
       "company": "RTX",
       "title": "Software Developer Intern",
@@ -751,7 +751,7 @@
       "datePosted": 1795996800,
       "source": "aggregator",
       "season": null,
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "simplify:fac17344-892e-416b-9858-51667e4d1936",
