@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-01T11:10:18Z",
+  "generatedAt": "2026-12-01T11:20:17Z",
   "totalOpen": 1489,
   "totalNewgrad": 256,
   "totalOther": 1233,
@@ -14,7 +14,7 @@
       "datePosted": 1796120714,
       "source": "aggregator",
       "season": null,
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "simplify:41ef9a42-381a-4d02-b729-22922056319c",
@@ -47,7 +47,7 @@
       "datePosted": 1796112034,
       "source": "aggregator",
       "season": null,
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "simplify:8822c8c6-f61f-4478-974a-ecb7282600a0",
@@ -83,6 +83,17 @@
       "isNew": false
     },
     {
+      "id": "newgrad-jobs:6b0ea482ee8438c63c014cd9",
+      "company": "TikTok",
+      "title": "Software Engineer - Graduate (CIS) - 2027 Start",
+      "url": "https://jobright.ai/jobs/info/6b0ea482ee8438c63c014cd9",
+      "location": "San Jose, CA",
+      "datePosted": 1796092930,
+      "source": "newgrad-jobs",
+      "season": null,
+      "isNew": true
+    },
+    {
       "id": "newgrad-jobs:6b00be8f0f536e0ba7276dbf",
       "company": "Render",
       "title": "Software Engineer, Application Security (all levels)",
@@ -92,6 +103,39 @@
       "source": "newgrad-jobs",
       "season": null,
       "isNew": false
+    },
+    {
+      "id": "newgrad-jobs:6b0ea1589494bbeafd9ac995",
+      "company": "Intuitive",
+      "title": "AI/ML Engineer Intern",
+      "url": "https://jobright.ai/jobs/info/6b0ea1589494bbeafd9ac995",
+      "location": "Sunnyvale, CA",
+      "datePosted": 1796092120,
+      "source": "newgrad-jobs",
+      "season": null,
+      "isNew": true
+    },
+    {
+      "id": "newgrad-jobs:6ad695de950ef68d5183b772",
+      "company": "Netflix",
+      "title": "Software Engineer Intern - Summer 2027",
+      "url": "https://jobright.ai/jobs/info/6ad695de950ef68d5183b772",
+      "location": "Los Gatos, CA; Los Angeles, CA",
+      "datePosted": 1796091404,
+      "source": "newgrad-jobs",
+      "season": "Summer 2027",
+      "isNew": false
+    },
+    {
+      "id": "newgrad-jobs:6abaadc3ad8589219ef7ea1f",
+      "company": "RTX",
+      "title": "2027 Summer/Fall Co-op, AGS Software Engineering (Onsite)",
+      "url": "https://jobright.ai/jobs/info/6abaadc3ad8589219ef7ea1f",
+      "location": "Cedar Rapids, IA",
+      "datePosted": 1796091169,
+      "source": "newgrad-jobs",
+      "season": "Summer 2027",
+      "isNew": true
     },
     {
       "id": "newgrad-jobs:6b0e9cc2ee8438c63c014aed",
@@ -122,6 +166,28 @@
       "url": "https://jobright.ai/jobs/info/6b0e955f9494bbeafd9ac71e",
       "location": "Bridgeton, MO",
       "datePosted": 1796089055,
+      "source": "newgrad-jobs",
+      "season": null,
+      "isNew": false
+    },
+    {
+      "id": "newgrad-jobs:6a99bd37ad752e2ad55018ea",
+      "company": "Adobe",
+      "title": "2027 Intern - Software Engineer",
+      "url": "https://jobright.ai/jobs/info/6a99bd37ad752e2ad55018ea",
+      "location": "San Jose, CA; Waltham, MA; Austin, TX; San Francisco, CA; Lehi, UT; Seattle, WA; New York, NY",
+      "datePosted": 1796088598,
+      "source": "newgrad-jobs",
+      "season": null,
+      "isNew": true
+    },
+    {
+      "id": "newgrad-jobs:6a960b44c8763a3a87ffe1bd",
+      "company": "Adobe",
+      "title": "2027 Intern - Machine Learning Engineer",
+      "url": "https://jobright.ai/jobs/info/6a960b44c8763a3a87ffe1bd",
+      "location": "San Jose, CA; Waltham, MA; San Francisco, CA; Austin, TX; Seattle, WA; Lehi, UT; New York, NY",
+      "datePosted": 1796088597,
       "source": "newgrad-jobs",
       "season": null,
       "isNew": false
@@ -221,17 +287,6 @@
       "url": "https://jobright.ai/jobs/info/6b0e6164bfbd3c7230fb1f5e",
       "location": "United States",
       "datePosted": 1796075748,
-      "source": "newgrad-jobs",
-      "season": null,
-      "isNew": false
-    },
-    {
-      "id": "newgrad-jobs:6b0e36d8fdad843b97fdc1ee",
-      "company": "Oracle",
-      "title": "Software Developer \u2013 Oracle Health CCL / SQL",
-      "url": "https://jobright.ai/jobs/info/6b0e36d8fdad843b97fdc1ee",
-      "location": "United States",
-      "datePosted": 1796075130,
       "source": "newgrad-jobs",
       "season": null,
       "isNew": false
@@ -446,10 +501,10 @@
       "isNew": false
     },
     {
-      "id": "newgrad-jobs:6ada9fd73a69033df225aef7",
+      "id": "newgrad-jobs:6ada916e950ef68d51858f50",
       "company": "HDR",
       "title": "Software Engineer",
-      "url": "https://jobright.ai/jobs/info/6ada9fd73a69033df225aef7",
+      "url": "https://jobright.ai/jobs/info/6ada916e950ef68d51858f50",
       "location": "Omaha, NE; St. Louis, MO; Minneapolis, MN; Seattle, WA; Salt Lake City, UT",
       "datePosted": 1796060506,
       "source": "newgrad-jobs",
@@ -749,61 +804,6 @@
       "url": "https://jobright.ai/jobs/info/6b0deb57f91499900ee5ad82",
       "location": "New York, NY",
       "datePosted": 1796052194,
-      "source": "newgrad-jobs",
-      "season": null,
-      "isNew": false
-    },
-    {
-      "id": "newgrad-jobs:6b0de05df91499900ee5a644",
-      "company": "RTX",
-      "title": "Software Engineering Intern (Summer 2027)",
-      "url": "https://jobright.ai/jobs/info/6b0de05df91499900ee5a644",
-      "location": "El Segundo, CA",
-      "datePosted": 1796051691,
-      "source": "newgrad-jobs",
-      "season": "Summer 2027",
-      "isNew": false
-    },
-    {
-      "id": "newgrad-jobs:6b00b20e0f536e0ba72765e0",
-      "company": "AAA Northeast",
-      "title": "Google Dialogflow Developer I (61088)",
-      "url": "https://jobright.ai/jobs/info/6b00b20e0f536e0ba72765e0",
-      "location": "Providence, RI",
-      "datePosted": 1796051472,
-      "source": "newgrad-jobs",
-      "season": null,
-      "isNew": false
-    },
-    {
-      "id": "newgrad-jobs:6b0df4b4c5b0bc482624035f",
-      "company": "Jonas Software",
-      "title": "Software Engineer - Intern",
-      "url": "https://jobright.ai/jobs/info/6b0df4b4c5b0bc482624035f",
-      "location": "United States",
-      "datePosted": 1796051451,
-      "source": "newgrad-jobs",
-      "season": null,
-      "isNew": false
-    },
-    {
-      "id": "newgrad-jobs:6b0e0263f91499900ee5baa1",
-      "company": "Gusto",
-      "title": "Software Engineer Internship (Summer 2027)",
-      "url": "https://jobright.ai/jobs/info/6b0e0263f91499900ee5baa1",
-      "location": "New York, NY; San Francisco, CA",
-      "datePosted": 1796051427,
-      "source": "newgrad-jobs",
-      "season": "Summer 2027",
-      "isNew": false
-    },
-    {
-      "id": "newgrad-jobs:6b0dd3e94ecd54c2a7ecb2a3",
-      "company": "BRG",
-      "title": "Junior Software Engineer",
-      "url": "https://jobright.ai/jobs/info/6b0dd3e94ecd54c2a7ecb2a3",
-      "location": "Chicago, IL",
-      "datePosted": 1796050459,
       "source": "newgrad-jobs",
       "season": null,
       "isNew": false
