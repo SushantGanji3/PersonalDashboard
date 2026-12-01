@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-01T00:00:22Z",
-  "totalOpen": 1501,
-  "totalNewgrad": 250,
-  "totalOther": 1251,
+  "generatedAt": "2026-12-01T00:10:18Z",
+  "totalOpen": 1502,
+  "totalNewgrad": 248,
+  "totalOther": 1254,
   "source": "job-alerts (SimplifyJobs / vanshb03) + newgrad-jobs.com",
   "items": [
     {
@@ -39,15 +39,15 @@
       "isNew": false
     },
     {
-      "id": "simplify:fad42810-a923-4aaa-8d2b-24a69ca14bba",
+      "id": "simplify:b251ec7b-f829-40c1-81e0-97f54d07609a",
       "company": "Gusto",
       "title": "Software Engineer Intern",
-      "url": "https://go.vansh.nyc/1Ms",
-      "location": "New York, NY, San Francisco, CA",
-      "datePosted": 1796063178,
+      "url": "https://job-boards.greenhouse.io/gusto/jobs/8415853",
+      "location": "SF, NYC",
+      "datePosted": 1796062631,
       "source": "aggregator",
-      "season": "Summer",
-      "isNew": false
+      "season": null,
+      "isNew": true
     },
     {
       "id": "simplify:b859cb5c-c129-4a1c-a146-d93615b28d5e",
@@ -70,6 +70,39 @@
       "source": "aggregator",
       "season": "Summer",
       "isNew": false
+    },
+    {
+      "id": "newgrad-jobs:6b00b20e0f536e0ba72765e0",
+      "company": "AAA Northeast",
+      "title": "Google Dialogflow Developer I (61088)",
+      "url": "https://jobright.ai/jobs/info/6b00b20e0f536e0ba72765e0",
+      "location": "Providence, RI",
+      "datePosted": 1796051472,
+      "source": "newgrad-jobs",
+      "season": null,
+      "isNew": true
+    },
+    {
+      "id": "newgrad-jobs:6afb8451c5917ce34b5dba4d",
+      "company": "General Atomics",
+      "title": "Software Developer I",
+      "url": "https://jobright.ai/jobs/info/6afb8451c5917ce34b5dba4d",
+      "location": "Poway, CA",
+      "datePosted": 1796050990,
+      "source": "newgrad-jobs",
+      "season": null,
+      "isNew": true
+    },
+    {
+      "id": "newgrad-jobs:6b0dd3e94ecd54c2a7ecb2a3",
+      "company": "BRG",
+      "title": "Junior Software Engineer",
+      "url": "https://jobright.ai/jobs/info/6b0dd3e94ecd54c2a7ecb2a3",
+      "location": "Chicago, IL",
+      "datePosted": 1796050459,
+      "source": "newgrad-jobs",
+      "season": null,
+      "isNew": true
     },
     {
       "id": "newgrad-jobs:6b0ddf53f91499900ee5a55b",
@@ -699,39 +732,6 @@
       "isNew": false
     },
     {
-      "id": "newgrad-jobs:6b0db47439539c788e6db24b",
-      "company": "Blacksmith",
-      "title": "Software Engineering Intern",
-      "url": "https://jobright.ai/jobs/info/6b0db47439539c788e6db24b",
-      "location": "New York, NY",
-      "datePosted": 1796031476,
-      "source": "newgrad-jobs",
-      "season": null,
-      "isNew": false
-    },
-    {
-      "id": "newgrad-jobs:6afb1d2d04af1c9f075c401e",
-      "company": "IBM",
-      "title": "Data Engineer-Data Integration",
-      "url": "https://jobright.ai/jobs/info/6afb1d2d04af1c9f075c401e",
-      "location": "Paramus, NJ",
-      "datePosted": 1796030894,
-      "source": "newgrad-jobs",
-      "season": null,
-      "isNew": false
-    },
-    {
-      "id": "newgrad-jobs:6b0db08f4ecd54c2a7ec9c58",
-      "company": "Northrop Grumman",
-      "title": "2027 Associate Embedded Software Engineer - Roy UT",
-      "url": "https://jobright.ai/jobs/info/6b0db08f4ecd54c2a7ec9c58",
-      "location": "Roy, UT",
-      "datePosted": 1796030479,
-      "source": "newgrad-jobs",
-      "season": null,
-      "isNew": false
-    },
-    {
       "id": "simplify:df49dd9f-acb2-4bb4-9e85-d547b3605d9e",
       "company": "RTX",
       "title": "Software Developer Intern",
@@ -741,6 +741,17 @@
       "source": "aggregator",
       "season": null,
       "isNew": false
+    },
+    {
+      "id": "simplify:f546c4dc-1432-4699-8dd2-2d783fa4fa58",
+      "company": "CrowdStrike",
+      "title": "AI Research Intern - Launch",
+      "url": "https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers/job/USA---Sunnyvale-CA/AI-Research-Launch-Intern_R30599",
+      "location": "Austin, TX, Redmond, WA, Arlington County, Arlington, VA, Sunnyvale, CA",
+      "datePosted": 1795996800,
+      "source": "aggregator",
+      "season": null,
+      "isNew": true
     },
     {
       "id": "simplify:fac17344-892e-416b-9858-51667e4d1936",
@@ -1310,17 +1321,6 @@
       "url": "https://go.vansh.nyc/1CH",
       "location": "Littleton, CO",
       "datePosted": 1795061910,
-      "source": "aggregator",
-      "season": null,
-      "isNew": false
-    },
-    {
-      "id": "simplify:e8bbf313-db80-4a1b-b1fd-6c7cb8eb3583",
-      "company": "Meta AI",
-      "title": "Research Scientist Intern - Physics-Grounded Multimodal Robot Learning",
-      "url": "https://www.metacareers.com/jobs/994911809842621",
-      "location": "Redmond, WA",
-      "datePosted": 1795055981,
       "source": "aggregator",
       "season": null,
       "isNew": false
