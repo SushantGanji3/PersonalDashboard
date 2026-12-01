@@ -1,10 +1,21 @@
 {
-  "generatedAt": "2026-12-01T11:00:21Z",
-  "totalOpen": 1499,
-  "totalNewgrad": 257,
-  "totalOther": 1242,
+  "generatedAt": "2026-12-01T11:10:18Z",
+  "totalOpen": 1489,
+  "totalNewgrad": 256,
+  "totalOther": 1233,
   "source": "job-alerts (SimplifyJobs / vanshb03) + newgrad-jobs.com",
   "items": [
+    {
+      "id": "simplify:bbd5c0b4-c660-4946-bf58-3e6bd4125114",
+      "company": "TikTok",
+      "title": "Software Engineer Graduate Intern",
+      "url": "https://jobs.bytedance.com/en/position/7714218114375764277/detail",
+      "location": "San Jose, CA",
+      "datePosted": 1796120714,
+      "source": "aggregator",
+      "season": null,
+      "isNew": true
+    },
     {
       "id": "simplify:41ef9a42-381a-4d02-b729-22922056319c",
       "company": "TikTok",
@@ -26,6 +37,17 @@
       "source": "aggregator",
       "season": "Summer",
       "isNew": false
+    },
+    {
+      "id": "simplify:5e4b67d5-87fe-484c-8db3-279875da5bce",
+      "company": "Robinhood",
+      "title": "Software Engineer Intern - iOS",
+      "url": "https://boards.greenhouse.io/robinhood/jobs/8417735",
+      "location": "Menlo Park, CA",
+      "datePosted": 1796112034,
+      "source": "aggregator",
+      "season": null,
+      "isNew": true
     },
     {
       "id": "simplify:8822c8c6-f61f-4478-974a-ecb7282600a0",
@@ -57,6 +79,17 @@
       "location": "Menlo Park, CA, NYC",
       "datePosted": 1796094029,
       "source": "aggregator",
+      "season": null,
+      "isNew": false
+    },
+    {
+      "id": "newgrad-jobs:6b00be8f0f536e0ba7276dbf",
+      "company": "Render",
+      "title": "Software Engineer, Application Security (all levels)",
+      "url": "https://jobright.ai/jobs/info/6b00be8f0f536e0ba7276dbf",
+      "location": "United States; Canada",
+      "datePosted": 1796092252,
+      "source": "newgrad-jobs",
       "season": null,
       "isNew": false
     },
@@ -188,6 +221,17 @@
       "url": "https://jobright.ai/jobs/info/6b0e6164bfbd3c7230fb1f5e",
       "location": "United States",
       "datePosted": 1796075748,
+      "source": "newgrad-jobs",
+      "season": null,
+      "isNew": false
+    },
+    {
+      "id": "newgrad-jobs:6b0e36d8fdad843b97fdc1ee",
+      "company": "Oracle",
+      "title": "Software Developer \u2013 Oracle Health CCL / SQL",
+      "url": "https://jobright.ai/jobs/info/6b0e36d8fdad843b97fdc1ee",
+      "location": "United States",
+      "datePosted": 1796075130,
       "source": "newgrad-jobs",
       "season": null,
       "isNew": false
@@ -402,10 +446,10 @@
       "isNew": false
     },
     {
-      "id": "newgrad-jobs:6ada916e950ef68d51858f50",
+      "id": "newgrad-jobs:6ada9fd73a69033df225aef7",
       "company": "HDR",
       "title": "Software Engineer",
-      "url": "https://jobright.ai/jobs/info/6ada916e950ef68d51858f50",
+      "url": "https://jobright.ai/jobs/info/6ada9fd73a69033df225aef7",
       "location": "Omaha, NE; St. Louis, MO; Minneapolis, MN; Seattle, WA; Salt Lake City, UT",
       "datePosted": 1796060506,
       "source": "newgrad-jobs",
@@ -762,28 +806,6 @@
       "datePosted": 1796050459,
       "source": "newgrad-jobs",
       "season": null,
-      "isNew": false
-    },
-    {
-      "id": "newgrad-jobs:6b0ddf53f91499900ee5a55b",
-      "company": "Spectrum",
-      "title": "2027 Summer Intern: Software Engineer",
-      "url": "https://jobright.ai/jobs/info/6b0ddf53f91499900ee5a55b",
-      "location": "Greenwood Village, CO",
-      "datePosted": 1796049676,
-      "source": "newgrad-jobs",
-      "season": "Summer 2027",
-      "isNew": false
-    },
-    {
-      "id": "newgrad-jobs:6afb613304af1c9f075c7654",
-      "company": "Quest Analytics\u00ae,LLC",
-      "title": "Software Engineer Intern - C#, ASP.NET - Summer 2027 in Kansas City",
-      "url": "https://jobright.ai/jobs/info/6afb613304af1c9f075c7654",
-      "location": "Overland Park, KS",
-      "datePosted": 1796049304,
-      "source": "newgrad-jobs",
-      "season": "Summer 2027",
       "isNew": false
     },
     {
@@ -1301,28 +1323,6 @@
       "datePosted": 1795132221,
       "source": "aggregator",
       "season": null,
-      "isNew": false
-    },
-    {
-      "id": "simplify:23c15372-9632-404c-a541-af54e55a15f8",
-      "company": "Lucid Motors",
-      "title": "AI & Data Intern - Applied AI/Machine Learning",
-      "url": "https://lucidmotors.com/careers/search/5290919007?gh_jid=5290919007",
-      "location": "Newark, CA",
-      "datePosted": 1795130683,
-      "source": "aggregator",
-      "season": null,
-      "isNew": false
-    },
-    {
-      "id": "simplify:bea86153-9907-43c5-afce-d4d63988acef",
-      "company": "Microsoft",
-      "title": "Research Intern, AI/Machine Learning Numerics & Efficiency",
-      "url": "https://go.vansh.nyc/1Dx",
-      "location": "Redmond, WA, Mountain View, CA",
-      "datePosted": 1795128875,
-      "source": "aggregator",
-      "season": "Summer",
       "isNew": false
     }
   ]
