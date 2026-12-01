@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-01T13:10:16Z",
-  "totalOpen": 1483,
-  "totalNewgrad": 249,
+  "generatedAt": "2026-12-01T13:20:19Z",
+  "totalOpen": 1480,
+  "totalNewgrad": 246,
   "totalOther": 1234,
   "source": "job-alerts (SimplifyJobs / vanshb03) + newgrad-jobs.com",
   "items": [
@@ -69,7 +69,7 @@
       "datePosted": 1796097946,
       "source": "newgrad-jobs",
       "season": null,
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "newgrad-jobs:6a900e320bd89e205d24861b",
@@ -105,6 +105,17 @@
       "isNew": false
     },
     {
+      "id": "newgrad-jobs:6a5f65eab0f20036bc630b44",
+      "company": "Palantir",
+      "title": "Software Engineer - Apollo Platform",
+      "url": "https://jobright.ai/jobs/info/6a5f65eab0f20036bc630b44",
+      "location": "New York, NY",
+      "datePosted": 1796097669,
+      "source": "newgrad-jobs",
+      "season": null,
+      "isNew": false
+    },
+    {
       "id": "newgrad-jobs:6ae8d00ba2a252e219429a9e",
       "company": "Garmin",
       "title": "Cyber Security Engineer Intern",
@@ -116,6 +127,28 @@
       "isNew": false
     },
     {
+      "id": "newgrad-jobs:6b0e154bf91499900ee5c12c",
+      "company": "HP",
+      "title": "Software Engineer, Device Experience - HP IQ",
+      "url": "https://jobright.ai/jobs/info/6b0e154bf91499900ee5c12c",
+      "location": "San Francisco, CA",
+      "datePosted": 1796096152,
+      "source": "newgrad-jobs",
+      "season": null,
+      "isNew": true
+    },
+    {
+      "id": "newgrad-jobs:6b0df8c4c5b0bc4826240563",
+      "company": "Veeva Systems",
+      "title": "Software Engineer in Test",
+      "url": "https://jobright.ai/jobs/info/6b0df8c4c5b0bc4826240563",
+      "location": "United States",
+      "datePosted": 1796096098,
+      "source": "newgrad-jobs",
+      "season": null,
+      "isNew": true
+    },
+    {
       "id": "newgrad-jobs:6ab301f7326574570a0046b8",
       "company": "MatX",
       "title": "Software Engineer, AI Tooling",
@@ -124,7 +157,7 @@
       "datePosted": 1796095491,
       "source": "newgrad-jobs",
       "season": null,
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "newgrad-jobs:6ab920e53a2ec87116e28359",
@@ -135,7 +168,7 @@
       "datePosted": 1796095417,
       "source": "newgrad-jobs",
       "season": "Summer 2027",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "newgrad-jobs:6a9740adb22f636c81416f5d",
@@ -158,6 +191,17 @@
       "source": "newgrad-jobs",
       "season": null,
       "isNew": false
+    },
+    {
+      "id": "newgrad-jobs:6b0e18d30b5cbee9a01ecdd2",
+      "company": "RTX",
+      "title": "Software Engineer I (Onsite)",
+      "url": "https://jobright.ai/jobs/info/6b0e18d30b5cbee9a01ecdd2",
+      "location": "Cedar Rapids, IA",
+      "datePosted": 1796095188,
+      "source": "newgrad-jobs",
+      "season": null,
+      "isNew": true
     },
     {
       "id": "simplify:6edf7c31-0afc-4a7f-917a-1207d7e68fe9",
@@ -190,7 +234,7 @@
       "datePosted": 1796094398,
       "source": "newgrad-jobs",
       "season": "Summer 2027",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "simplify:764cf40b-f340-4e08-b750-522b43d29670",
@@ -424,17 +468,6 @@
       "isNew": false
     },
     {
-      "id": "newgrad-jobs:6b0e36d8fdad843b97fdc1ee",
-      "company": "Oracle",
-      "title": "Software Developer \u2013 Oracle Health CCL / SQL",
-      "url": "https://jobright.ai/jobs/info/6b0e36d8fdad843b97fdc1ee",
-      "location": "United States",
-      "datePosted": 1796075130,
-      "source": "newgrad-jobs",
-      "season": null,
-      "isNew": false
-    },
-    {
       "id": "newgrad-jobs:6aa9309ceff87f571fc9881d",
       "company": "VT Group (VTG)",
       "title": "Web Developer",
@@ -644,10 +677,10 @@
       "isNew": false
     },
     {
-      "id": "newgrad-jobs:6ada9355e4b94611ab85e178",
+      "id": "newgrad-jobs:6ada9fd73a69033df225aef7",
       "company": "HDR",
       "title": "Software Engineer",
-      "url": "https://jobright.ai/jobs/info/6ada9355e4b94611ab85e178",
+      "url": "https://jobright.ai/jobs/info/6ada9fd73a69033df225aef7",
       "location": "Omaha, NE; St. Louis, MO; Minneapolis, MN; Seattle, WA; Salt Lake City, UT",
       "datePosted": 1796060506,
       "source": "newgrad-jobs",
@@ -771,39 +804,6 @@
       "url": "https://jobright.ai/jobs/info/6b0e1824c5b0bc48262413b8",
       "location": "Chicago, IL",
       "datePosted": 1796055190,
-      "source": "newgrad-jobs",
-      "season": null,
-      "isNew": false
-    },
-    {
-      "id": "newgrad-jobs:6b0deb79f91499900ee5ad93",
-      "company": "Visa",
-      "title": "Systems Engineer Intern - Summer 2027, Austin, TX",
-      "url": "https://jobright.ai/jobs/info/6b0deb79f91499900ee5ad93",
-      "location": "Austin, TX",
-      "datePosted": 1796054927,
-      "source": "newgrad-jobs",
-      "season": "Summer 2027",
-      "isNew": false
-    },
-    {
-      "id": "newgrad-jobs:6b0e0f454ecd54c2a7ecd4d1",
-      "company": "Tesphase",
-      "title": "Software Engineer Intern",
-      "url": "https://jobright.ai/jobs/info/6b0e0f454ecd54c2a7ecd4d1",
-      "location": "United States",
-      "datePosted": 1796054725,
-      "source": "newgrad-jobs",
-      "season": null,
-      "isNew": false
-    },
-    {
-      "id": "newgrad-jobs:6b0dc4f1c5b0bc482623e630",
-      "company": "Cisco",
-      "title": "Data Engineer I (Intern) - United States",
-      "url": "https://jobright.ai/jobs/info/6b0dc4f1c5b0bc482623e630",
-      "location": "Durham, NC",
-      "datePosted": 1796054615,
       "source": "newgrad-jobs",
       "season": null,
       "isNew": false
