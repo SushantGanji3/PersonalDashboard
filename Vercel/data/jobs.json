@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-01T11:20:17Z",
-  "totalOpen": 1489,
-  "totalNewgrad": 256,
+  "generatedAt": "2026-12-01T11:30:20Z",
+  "totalOpen": 1488,
+  "totalNewgrad": 255,
   "totalOther": 1233,
   "source": "job-alerts (SimplifyJobs / vanshb03) + newgrad-jobs.com",
   "items": [
@@ -91,7 +91,7 @@
       "datePosted": 1796092930,
       "source": "newgrad-jobs",
       "season": null,
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "newgrad-jobs:6b00be8f0f536e0ba7276dbf",
@@ -113,7 +113,7 @@
       "datePosted": 1796092120,
       "source": "newgrad-jobs",
       "season": null,
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "newgrad-jobs:6ad695de950ef68d5183b772",
@@ -135,7 +135,7 @@
       "datePosted": 1796091169,
       "source": "newgrad-jobs",
       "season": "Summer 2027",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "newgrad-jobs:6b0e9cc2ee8438c63c014aed",
@@ -179,7 +179,7 @@
       "datePosted": 1796088598,
       "source": "newgrad-jobs",
       "season": null,
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "newgrad-jobs:6a960b44c8763a3a87ffe1bd",
@@ -287,6 +287,17 @@
       "url": "https://jobright.ai/jobs/info/6b0e6164bfbd3c7230fb1f5e",
       "location": "United States",
       "datePosted": 1796075748,
+      "source": "newgrad-jobs",
+      "season": null,
+      "isNew": false
+    },
+    {
+      "id": "newgrad-jobs:6b0e36d8fdad843b97fdc1ee",
+      "company": "Oracle",
+      "title": "Software Developer \u2013 Oracle Health CCL / SQL",
+      "url": "https://jobright.ai/jobs/info/6b0e36d8fdad843b97fdc1ee",
+      "location": "United States",
+      "datePosted": 1796075130,
       "source": "newgrad-jobs",
       "season": null,
       "isNew": false
@@ -501,10 +512,10 @@
       "isNew": false
     },
     {
-      "id": "newgrad-jobs:6ada916e950ef68d51858f50",
+      "id": "newgrad-jobs:6ada9fd73a69033df225aef7",
       "company": "HDR",
       "title": "Software Engineer",
-      "url": "https://jobright.ai/jobs/info/6ada916e950ef68d51858f50",
+      "url": "https://jobright.ai/jobs/info/6ada9fd73a69033df225aef7",
       "location": "Omaha, NE; St. Louis, MO; Minneapolis, MN; Seattle, WA; Salt Lake City, UT",
       "datePosted": 1796060506,
       "source": "newgrad-jobs",
@@ -795,17 +806,6 @@
       "datePosted": 1796052359,
       "source": "newgrad-jobs",
       "season": "Summer 2027",
-      "isNew": false
-    },
-    {
-      "id": "newgrad-jobs:6b0deb57f91499900ee5ad82",
-      "company": "Thornton Tomasetti",
-      "title": "AI & Computer Vision Intern",
-      "url": "https://jobright.ai/jobs/info/6b0deb57f91499900ee5ad82",
-      "location": "New York, NY",
-      "datePosted": 1796052194,
-      "source": "newgrad-jobs",
-      "season": null,
       "isNew": false
     },
     {
