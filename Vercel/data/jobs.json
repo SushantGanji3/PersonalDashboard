@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-01T02:20:16Z",
-  "totalOpen": 1510,
-  "totalNewgrad": 257,
-  "totalOther": 1253,
+  "generatedAt": "2026-12-01T02:30:19Z",
+  "totalOpen": 1513,
+  "totalNewgrad": 259,
+  "totalOther": 1254,
   "source": "job-alerts (SimplifyJobs / vanshb03) + newgrad-jobs.com",
   "items": [
     {
@@ -61,6 +61,17 @@
       "isNew": false
     },
     {
+      "id": "newgrad-jobs:6ac43cea372c01f6cd734f29",
+      "company": "Anduril",
+      "title": "2027 Systems Engineer Intern",
+      "url": "https://jobright.ai/jobs/info/6ac43cea372c01f6cd734f29",
+      "location": "Boston, MA; Costa Mesa, CA; Fort Collins, CO; Reston, VA; Seattle, WA",
+      "datePosted": 1796061020,
+      "source": "newgrad-jobs",
+      "season": null,
+      "isNew": true
+    },
+    {
       "id": "simplify:1c1d1053-6ffa-43f0-8fe4-21b66be6900b",
       "company": "Cisco",
       "title": "Data Engineer I Intern",
@@ -102,7 +113,7 @@
       "datePosted": 1796058848,
       "source": "newgrad-jobs",
       "season": null,
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "newgrad-jobs:6b0e1d70aef74e7327648270",
@@ -400,6 +411,17 @@
       "source": "newgrad-jobs",
       "season": null,
       "isNew": false
+    },
+    {
+      "id": "newgrad-jobs:6b0de05df91499900ee5a644",
+      "company": "RTX",
+      "title": "Software Engineering Intern (Summer 2027)",
+      "url": "https://jobright.ai/jobs/info/6b0de05df91499900ee5a644",
+      "location": "El Segundo, CA",
+      "datePosted": 1796051691,
+      "source": "newgrad-jobs",
+      "season": "Summer 2027",
+      "isNew": true
     },
     {
       "id": "newgrad-jobs:6b00b20e0f536e0ba72765e0",
@@ -710,26 +732,15 @@
       "isNew": false
     },
     {
-      "id": "newgrad-jobs:6b0dc6f4f91499900ee59511",
-      "company": "Atlassian",
-      "title": "Data Engineer Intern, 2027 Summer U.S.",
-      "url": "https://jobright.ai/jobs/info/6b0dc6f4f91499900ee59511",
-      "location": "Seattle, WA",
-      "datePosted": 1796041970,
-      "source": "newgrad-jobs",
-      "season": "Summer 2027",
-      "isNew": false
-    },
-    {
-      "id": "newgrad-jobs:6a5ea1aff3674a0545d2a3c6",
-      "company": "TikTok",
-      "title": "AI software Engineer Project Intern (Transaction Platform) - 2026 Start (BS/MS)",
-      "url": "https://jobright.ai/jobs/info/6a5ea1aff3674a0545d2a3c6",
-      "location": "San Jose, CA",
-      "datePosted": 1796041947,
-      "source": "newgrad-jobs",
+      "id": "simplify:48e8168b-7e6c-4ca6-8ad9-db092de378b5",
+      "company": "Northrop Grumman",
+      "title": "New Grad 2027: Software Engineer",
+      "url": "https://go.vansh.nyc/1Ng",
+      "location": "Dulles, VA",
+      "datePosted": 1796005036,
+      "source": "aggregator",
       "season": null,
-      "isNew": false
+      "isNew": true
     },
     {
       "id": "simplify:df49dd9f-acb2-4bb4-9e85-d547b3605d9e",
@@ -1310,17 +1321,6 @@
       "url": "https://go.vansh.nyc/1D5",
       "location": "Redmond, WA",
       "datePosted": 1795121320,
-      "source": "aggregator",
-      "season": null,
-      "isNew": false
-    },
-    {
-      "id": "simplify:012cbd61-9586-48d1-ad35-dbd516313c1b",
-      "company": "Lockheed Martin",
-      "title": "Embedded Software Engineer",
-      "url": "https://go.vansh.nyc/1CH",
-      "location": "Littleton, CO",
-      "datePosted": 1795061910,
       "source": "aggregator",
       "season": null,
       "isNew": false
