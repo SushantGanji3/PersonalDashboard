@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-01T16:50:16Z",
+  "generatedAt": "2026-12-01T17:00:24Z",
   "totalOpen": 1482,
   "totalNewgrad": 250,
   "totalOther": 1232,
@@ -61,6 +61,17 @@
       "isNew": false
     },
     {
+      "id": "newgrad-jobs:6b0ed7b0b92357529f91e500",
+      "company": "Sparksoft Corporation",
+      "title": "Junior Software Engineer",
+      "url": "https://jobright.ai/jobs/info/6b0ed7b0b92357529f91e500",
+      "location": "Columbia, MD",
+      "datePosted": 1796111831,
+      "source": "newgrad-jobs",
+      "season": null,
+      "isNew": false
+    },
+    {
       "id": "newgrad-jobs:6b0eee548da39f9dd1b942e8",
       "company": "Propopia",
       "title": "AI Engineer Intern",
@@ -69,7 +80,18 @@
       "datePosted": 1796111828,
       "source": "newgrad-jobs",
       "season": null,
-      "isNew": true
+      "isNew": false
+    },
+    {
+      "id": "newgrad-jobs:6b0edeac8da39f9dd1b93a07",
+      "company": "Infleqtion",
+      "title": "Associate Machine Learning Engineer",
+      "url": "https://jobright.ai/jobs/info/6b0edeac8da39f9dd1b93a07",
+      "location": "Chicago, IL",
+      "datePosted": 1796111376,
+      "source": "newgrad-jobs",
+      "season": null,
+      "isNew": false
     },
     {
       "id": "newgrad-jobs:6afb77cc06c0aac84dd96042",
@@ -78,6 +100,17 @@
       "url": "https://jobright.ai/jobs/info/6afb77cc06c0aac84dd96042",
       "location": "Cambridge, MA",
       "datePosted": 1796110420,
+      "source": "newgrad-jobs",
+      "season": null,
+      "isNew": false
+    },
+    {
+      "id": "newgrad-jobs:6b00946ee0dc961959282338",
+      "company": "SAIC",
+      "title": "Software Engineer Associate",
+      "url": "https://jobright.ai/jobs/info/6b00946ee0dc961959282338",
+      "location": "Pensacola, FL",
+      "datePosted": 1796110200,
       "source": "newgrad-jobs",
       "season": null,
       "isNew": true
@@ -113,7 +146,7 @@
       "datePosted": 1796108503,
       "source": "newgrad-jobs",
       "season": "Summer 2027",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "newgrad-jobs:6ad64e37e4b94611ab83d261",
@@ -138,15 +171,15 @@
       "isNew": false
     },
     {
-      "id": "newgrad-jobs:6b0edeac8da39f9dd1b93a07",
-      "company": "Infleqtion",
-      "title": "Associate Machine Learning Engineer",
-      "url": "https://jobright.ai/jobs/info/6b0edeac8da39f9dd1b93a07",
-      "location": "Chicago, IL",
-      "datePosted": 1796107820,
+      "id": "newgrad-jobs:6a58d98e63a8f619507beb38",
+      "company": "Millennial Software",
+      "title": "Junior-Mid Full Stack Developer, TS/SCI with CI Poly - $95K-$180K + 15% 401k",
+      "url": "https://jobright.ai/jobs/info/6a58d98e63a8f619507beb38",
+      "location": "Chantilly, VA; Fairfax, VA; McLean, VA; Sterling, VA; Colorado Springs, CO",
+      "datePosted": 1796108138,
       "source": "newgrad-jobs",
       "season": null,
-      "isNew": false
+      "isNew": true
     },
     {
       "id": "newgrad-jobs:6b0edcc27e6652edfa94c50e",
@@ -177,17 +210,6 @@
       "url": "https://jobright.ai/jobs/info/6b0889610bd5d5fe945f4d28",
       "location": "Chantilly, VA",
       "datePosted": 1796106413,
-      "source": "newgrad-jobs",
-      "season": null,
-      "isNew": false
-    },
-    {
-      "id": "newgrad-jobs:6b0ed7b0b92357529f91e500",
-      "company": "Sparksoft Corporation",
-      "title": "Junior Software Engineer",
-      "url": "https://jobright.ai/jobs/info/6b0ed7b0b92357529f91e500",
-      "location": "Columbia, MD",
-      "datePosted": 1796106032,
       "source": "newgrad-jobs",
       "season": null,
       "isNew": false
@@ -270,6 +292,28 @@
       "isNew": false
     },
     {
+      "id": "newgrad-jobs:6a7f8148e51a1e18a2413669",
+      "company": "Twitch",
+      "title": "Software Engineer I, Payments",
+      "url": "https://jobright.ai/jobs/info/6a7f8148e51a1e18a2413669",
+      "location": "San Francisco, CA",
+      "datePosted": 1796104481,
+      "source": "newgrad-jobs",
+      "season": null,
+      "isNew": true
+    },
+    {
+      "id": "newgrad-jobs:6a0f453b619335383fb2a762",
+      "company": "Neuralink",
+      "title": "Software Engineer, BCI Applications",
+      "url": "https://jobright.ai/jobs/info/6a0f453b619335383fb2a762",
+      "location": "San Francisco, CA; South San Francisco, CA",
+      "datePosted": 1796103789,
+      "source": "newgrad-jobs",
+      "season": null,
+      "isNew": true
+    },
+    {
       "id": "newgrad-jobs:6ad6608352aa6152bb694a42",
       "company": "Scale",
       "title": "Machine Learning Research Intern (Summer 2027)",
@@ -333,7 +377,7 @@
       "datePosted": 1796101356,
       "source": "newgrad-jobs",
       "season": null,
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "newgrad-jobs:6b0e1276c5b0bc482624108d",
@@ -575,7 +619,7 @@
       "datePosted": 1796093656,
       "source": "newgrad-jobs",
       "season": null,
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "newgrad-jobs:6a7f7b9d19ce4e6e9d93854b",
@@ -750,50 +794,6 @@
       "location": "San Jose, CA, San Jos\u00e9 Province, San Jos\u00e9, Costa Rica",
       "datePosted": 1796079878,
       "source": "aggregator",
-      "season": null,
-      "isNew": false
-    },
-    {
-      "id": "newgrad-jobs:6b0e6ab9fdad843b97fdce57",
-      "company": "The Swift Group, LLC",
-      "title": "Software Engineer (SWE Level 0 and 1)",
-      "url": "https://jobright.ai/jobs/info/6b0e6ab9fdad843b97fdce57",
-      "location": "Annapolis Junction, MD",
-      "datePosted": 1796078137,
-      "source": "newgrad-jobs",
-      "season": null,
-      "isNew": false
-    },
-    {
-      "id": "newgrad-jobs:6b0deb75c5b0bc482623ff3e",
-      "company": "CareSource",
-      "title": "2027 Summer Internship Program - Software Engineer",
-      "url": "https://jobright.ai/jobs/info/6b0deb75c5b0bc482623ff3e",
-      "location": "United States",
-      "datePosted": 1796077372,
-      "source": "newgrad-jobs",
-      "season": "Summer 2027",
-      "isNew": false
-    },
-    {
-      "id": "newgrad-jobs:6b0e64c500902d857e8b017c",
-      "company": "Amazon",
-      "title": "Robotics Data Specialist, Frontier AI & Robotics (FAR)",
-      "url": "https://jobright.ai/jobs/info/6b0e64c500902d857e8b017c",
-      "location": "San Francisco, CA",
-      "datePosted": 1796076613,
-      "source": "newgrad-jobs",
-      "season": null,
-      "isNew": false
-    },
-    {
-      "id": "newgrad-jobs:6b0e6164bfbd3c7230fb1f5e",
-      "company": "Peraton",
-      "title": "Mission Systems Software & Edge Computing Intern - Norman, OK",
-      "url": "https://jobright.ai/jobs/info/6b0e6164bfbd3c7230fb1f5e",
-      "location": "United States",
-      "datePosted": 1796075748,
-      "source": "newgrad-jobs",
       "season": null,
       "isNew": false
     },
